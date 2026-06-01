@@ -1,0 +1,14 @@
+[Mapa55]
+Name=Minas Tirith
+MusicNum=20
+StartPos=0-0-0
+Restringir=No
+Terreno=CIUDAD
+Zona=CIUDAD
+pk=1
+BackUp= 1
+Criminal= 2
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0

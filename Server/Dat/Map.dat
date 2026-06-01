@@ -1,0 +1,6 @@
+'En este archivo se debe especificar la cantidad de mapas
+'que cargará el servidor
+
+[INIT]
+MapPath=\Maps\
+NumMaps=316

@@ -1,0 +1,14 @@
+[MAPA5]
+MusicNum=11
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0
+BackUp= 1
+Pk=1
+Name=Hobbiton
+Terreno=BOSQUE
+Zona=CIUDAD
+Restringir=45
+StartPos=0-0-0
+Criminal= 0

@@ -1,0 +1,10 @@
+[Mapa61]
+Name=Harad
+MusicNum=97
+StartPos=0-0-0
+Terreno=NIEVE
+Zona=CIUDAD
+Restringir=No
+BackUp= 1
+pk=1
+Criminal= 1

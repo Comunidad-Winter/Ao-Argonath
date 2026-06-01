@@ -1,0 +1,7 @@
+[Mapa10]
+MusicNum=3
+Name=Entrada a Rivendell
+StartPos=0-0-0
+Terreno=NIEVE
+Zona=CAMPO
+Restringir=No

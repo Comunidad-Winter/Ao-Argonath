@@ -1,0 +1,10 @@
+[Mapa157]
+Name=Montaña Solitaria
+MusicNum=28
+StartPos=0-0-0
+Terreno=CIUDAD
+Zona=CIUDAD
+Restringir=No
+BackUp= 1
+pk=1
+Criminal= 0

@@ -1,0 +1,1702 @@
+'Tipos....
+'1 actuan sobre HP,MANA,STA,HAM y SED
+'2 actuan sobre los estados de los usuarios
+'3 invocacion
+'4 materializa
+'5 Área
+'6 propiedades y estados (1 + 2)
+
+'Tagets....
+'1.....Usuario
+'2.....Npc
+'3.....Usuario Y Npc
+'4.....Terreno
+'5.....Área
+
+
+[INIT]
+NumeroHechizos=63
+
+[HECHIZO1]
+Nombre=Curar veneno
+Desc=Cura el envenenamiento
+PalabrasMagicas=NIHIL VED
+HechizeroMsg=Has curado a
+TargetMsg=te ha curado del envenenamiento.
+PropioMsg=Te has curado del envenenamiento.
+Tipo=2
+WAV=16
+FXgrh=2 'Número que ocupa en la lista de indexación.
+Loops=3
+CuraVeneno=1
+MinSkill=8
+ManaRequerido=10
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+[HECHIZO2]
+Nombre=Magic Dart
+Desc=Causa 1 a 5 puntos de daño a la víctima.
+PalabrasMagicas=ÖHL VOR PÊK
+HechizeroMsg=Has lanzado Magic Dart sobre
+TargetMsg=te ha lanzado Magic Dart.
+Tipo=1
+WAV=16
+FXgrh=15
+Loops=3
+Resis=1
+SubeHP=2
+MinHP=1
+MaxHP=5
+MinSkill=6
+ManaRequerido=12
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO3]
+Nombre=Curar heridas leves
+Desc=Curar heridas leves, restaura entre 1 y 5 puntos de salud.
+PalabrasMagicas=CORP SANCTIS
+
+HechizeroMsg=Has sanado a
+TargetMsg=te ha curado algunas heridas.
+PropioMsg=Te has curado algunas heridas.
+
+Tipo=1
+WAV=17
+FXgrh=0
+
+SubeHP=1
+MinHP=1
+MaxHP=5
+    
+SubeMana=0
+MinMana=0
+MaxMana=0
+    
+SubeSta=0
+MinSta=0
+MaxSta=0
+    
+SubeHam=0
+MinHam=0
+MaxHam=0
+    
+SubeSed=0
+MinSed=0
+MaxSed=0
+
+Invisibilidad=0
+Paraliza=0
+CuraVeneno=0
+Envenena=0
+Maldicion=0
+RemoverMaldicion=0
+Bendicion=0
+Revivir=0
+
+Invoca=0
+NumNpc=0
+
+materializa=0
+itemindex=0
+
+MinSkill=10
+ManaRequerido=10
+
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO4]
+Nombre=Envenenar
+Desc=Envenenamiento, provoca la muerte si no se contraresta el veneno.
+PalabrasMagicas=SERP XON IN
+
+HechizeroMsg=Has envenenado a
+TargetMsg=te ha envenenado.
+PropioMsg=Te has envenenado.
+
+Tipo=2
+WAV=16
+FXgrh=3
+Loops=3
+Resis=1
+
+Envenena=1
+MinSkill=20
+ManaRequerido=20
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO5]
+Nombre=Curar heridas graves
+Desc=Curar heridas graves, restaura entre 15 y 25 puntos de salud.
+PalabrasMagicas=EN CORP SANCTIS
+
+HechizeroMsg=Has sanado a
+TargetMsg=te ha curado algunas heridas.
+PropioMsg=Te has curado algunas heridas.
+
+Tipo=1
+WAV=18
+FXgrh=9
+loops=1
+
+SubeHP=1
+MinHP=15
+MaxHP=25
+    
+MinSkill=38
+ManaRequerido=40
+
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO6]
+Nombre=Flecha luminosa
+Desc=Causa 6 a 12 puntos de daño a la víctima.
+PalabrasMagicas=VAX PER
+HechizeroMsg=Has lanzado Flecha luminosa sobre 
+TargetMsg=te ha lanzado Flecha luminosa.
+PropioMsg=Has lanzado Flecha luminosa sobre ti.
+Tipo=1
+WAV=19
+FXgrh=0
+Resis=1
+SubeHP=2
+MinHP=6
+MaxHP=12
+    
+MinSkill=12
+ManaRequerido=20
+
+Target=3
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO7]
+Nombre=Relámpago
+Desc=Causa 12 a 20 puntos de daño a la víctima.
+PalabrasMagicas=SUN VAP
+HechizeroMsg=Has lanzado Relámpago sobre
+TargetMsg=te ha lanzado Relámpago.
+PropioMsg=Has lanzado Relámpago sobre ti.
+Tipo=1
+WAV=16
+FXgrh=10
+Resis=1
+
+SubeHP=2
+MinHP=12
+MaxHP=20
+    
+MinSkill=22
+ManaRequerido=40
+
+Target=3
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO8]
+Nombre=Bala de Angmar
+Desc=Causa 25 a 35 puntos de daño a la víctima.
+PalabrasMagicas=VAX IN TAR
+HechizeroMsg=Has lanzado Bala de Angmar sobre
+TargetMsg=te lanzó Bala de Angmar.
+PropioMsg=Has lanzado Bala de Angmar sobre ti.
+Tipo=1
+WAV=16
+FXgrh=31
+loops=1
+Resis=1
+
+SubeHP=2
+MinHP=25
+MaxHP=35
+    
+SubeMana=0
+MinMana=0
+MaxMana=0
+    
+SubeSta=0
+MinSta=0
+MaxSta=0
+    
+SubeHam=0
+MinHam=0
+MaxHam=0
+    
+SubeSed=0
+MinSed=0
+MaxSed=0
+
+Invisibilidad=0
+Paraliza=0
+CuraVeneno=0
+Envenena=0
+Maldicion=0
+Revivir=0
+
+Invoca=0
+NumNpc=0
+
+materializa=0
+itemindex=0
+
+MinSkill=38
+ManaRequerido=60
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO9]
+Nombre=Paralizar
+Desc=Paraliza por un momento a la víctima.
+PalabrasMagicas=HOAX VORP
+
+HechizeroMsg=Has paralizado a
+TargetMsg=te ha paralizado.
+PropioMsg=Te has paralizado.
+
+Tipo=2
+WAV=16
+FXgrh=8
+loops=1
+Paraliza=1
+
+MinSkill=60
+ManaRequerido=450
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO10]
+Nombre=Desparalizar
+Desc=Quita la paralisis.
+PalabrasMagicas=AN HOAX VORP
+
+HechizeroMsg=Has desparalizado a
+TargetMsg=te ha desparalizado.
+PropioMsg=Te has desparalizado.
+
+Tipo=2
+WAV=16
+FXgrh=35
+
+RemoverParalisis=1
+
+MinSkill=45
+ManaRequerido=300
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO11]
+Nombre=Resucitar
+Desc=Resucita un usuario muerto.
+PalabrasMagicas=AHIL KNÄ XÄR
+
+HechizeroMsg=Has resucitado a
+TargetMsg=te ha resucitado.
+PropioMsg=Te has resucitado.
+
+Tipo=2
+WAV=20
+FXgrh=0
+
+Revivir=1
+
+Invoca=0
+NumNpc=0
+
+materializa=0
+itemindex=0
+
+MinSkill=75
+ManaRequerido=450
+
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO12]
+Nombre=Provocar hambre
+Desc=Provocar hambre, provoca la pérdida de entre 20 y 50 puntos de la barra de hambre.
+PalabrasMagicas=ÔL AEX
+
+HechizeroMsg=Le has lanzado hambre a
+TargetMsg=te ha lanzado el hechizo hambre.
+PropioMsg=Te has lanzado el hechizo hambre.
+
+Tipo=1
+WAV=16
+Resis=1
+
+SubeHam=2
+MinHam=20
+MaxHam=50
+    
+MinSkill=5
+ManaRequerido=20
+
+Target=1
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO13]
+Nombre=Terrible hambre de Igôr
+Desc=Terrible hambre de Igôr, provoca la pérdida de todos los puntos de la barra de hambre. Este encantamiento fue creado por el mago Nimbul estudiando la conducta de los gigantes de las montañas, la primer victima de este hechizo fue un gigante llamado Igôr.
+PalabrasMagicas=ÛX'ÔL AEX
+
+HechizeroMsg=Le has lanzado Terrible hambre de Igôr a
+TargetMsg=te ha lanzado Terrible hambre de Igôr.
+PropioMsg=Te has lanzado Terrible hambre de Igôr.
+
+Tipo=1
+WAV=16
+Resis=1
+
+SubeHam=2
+MinHam=100
+MaxHam=100
+    
+MinSkill=35
+ManaRequerido=100
+
+Target=1
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO14]
+Nombre=Invisibilidad
+Desc=Vuelve invisible al objetivo, efecto no permanente.
+PalabrasMagicas=ROHL ÙX MAÏO
+HechizeroMsg=Has lanzado Invisibilidad sobre
+TargetMsg=te ha hecho invisible.
+PropioMsg=Te has hecho invisible.
+Tipo=2
+WAV=16
+FXgrh=0
+
+Invisibilidad=1
+
+MinSkill=87
+ManaRequerido=500
+
+Target=1
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO15]
+Nombre=Tormenta de fuego
+Desc=Causa 40 a 60 puntos de daño a la víctima.
+PalabrasMagicas=VAX IN TAR
+HechizeroMsg=Has lanzado Tormenta de fuego sobre
+TargetMsg=te ha lanzado Tormenta de fuego.
+PropioMsg=Te has lanzado Tormenta de fuego.
+Tipo=1
+WAV=27
+FXgrh=7
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=40
+MaxHP=60
+    
+MinSkill=70
+ManaRequerido=200
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO16]
+Nombre=Llamada a la Naturaleza
+Desc=Implora ayuda a la madre naturaleza, tres lobos acudirán en tu ayuda.
+PalabrasMagicas=Nãture et WörG
+HechizeroMsg=Has llamado a la Naturaleza
+Tipo=4
+WAV=17
+FXgrh=0
+
+Invoca=3
+NumNpc=545
+Cant=3
+
+MinSkill=40
+ManaRequerido=120
+
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO17]
+Nombre=Despertar Zombies
+Desc=Invoca la ayuda de los Zombies, tres Zombies acudirán en tu ayuda.
+PalabrasMagicas=MoÎ CámuA
+HechizeroMsg=Has invocado tres Zombies
+Tipo=4
+WAV=17
+FXgrh=0
+Invoca=3
+NumNpc=546
+Cant=3
+MinSkill=70
+ManaRequerido=220
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO18]
+Nombre=Celeridad
+Desc=Aumenta la agilidad del usuario que recibe el hechizo.
+PalabrasMagicas=YuP Â InC
+HechizeroMsg=Has lanzado celeridad sobre 
+TargetMsg=ha lanzado celeridad sobre ti.
+PropioMsg=Has lanzado celeridad sobre ti.
+Tipo=1
+WAV=17
+FXgrh=0
+
+SubeAG=1
+MinAG=2
+MaxAG=5
+
+MinSkill=20
+ManaRequerido=40
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO19]
+Nombre=Torpeza
+Desc=Reduce la agilidad del usuario que recibe el hechizo.
+PalabrasMagicas=ASYNC YuP Â InC
+HechizeroMsg=Has lanzado torpeza sobre 
+TargetMsg=ha lanzado torpeza sobre ti.
+PropioMsg=Has lanzado torpeza sobre ti.
+Tipo=1
+WAV=17
+FXgrh=0
+
+SubeAG=2
+MinAG=2
+MaxAG=5
+
+MinSkill=20
+ManaRequerido=20
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO20]
+Nombre=Fuerza Suprema
+Desc=Aumenta la fuerza del usuario que recibe el hechizo.
+PalabrasMagicas=Ar A'kron
+HechizeroMsg=Has lanzado Fuerza Suprema sobre 
+TargetMsg=ha lanzado Fuerza Suprema sobre ti.
+PropioMsg=Has lanzado Fuerza Suprema sobre ti.
+Tipo=1
+WAV=17
+FXgrh=0
+
+SubeFU=1
+MinFU=2
+MaxFU=5
+
+MinSkill=35
+ManaRequerido=50
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO21]
+Nombre=Debilidad
+Desc=Reduce la fuerza del usuario que recibe el hechizo.
+PalabrasMagicas=Xoom Varp
+HechizeroMsg=Has lanzado Debilidad sobre 
+TargetMsg=ha lanzado Debilidad sobre ti.
+PropioMsg=Has lanzado Debilidad sobre ti.
+Tipo=1
+WAV=17
+FXgrh=0
+
+SubeFU=2
+MinFU=2
+MaxFU=5
+
+MinSkill=35
+ManaRequerido=45
+Target=1
+
+
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO22]
+Nombre=Llamada a Uhkrul
+Desc=Invoca tres Dragones Rojos.
+PalabrasMagicas=Arg Zagañarak
+HechizeroMsg=Llamada a Uhkrul
+Tipo=4
+WAV=17
+FXgrh=0
+
+Invoca=1
+NumNpc=547
+Cant=3
+
+MinSkill=100
+ManaRequerido=1000
+
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO23]
+Nombre=Furia de Khröm
+Desc=Causa 70 a 90 puntos de daño a la víctima.
+PalabrasMagicas=T'hY Khröm Nãg
+HechizeroMsg=Has lanzado Furia de Khröm sobre
+TargetMsg=te ha lanzado Furia de Khröm.
+PropioMsg=Te has lanzado Furia de Khröm.
+Tipo=1
+WAV=27
+FXgrh=11
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=70
+MaxHP=90
+    
+MinSkill=75
+ManaRequerido=350
+
+Target=3
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO24]
+Nombre=Inmovilizar
+Desc=Paraliza por un momento a la víctima.
+PalabrasMagicas=Är Prop s'uo
+
+HechizeroMsg=Has paralizado a
+TargetMsg=te ha paralizado.
+PropioMsg=Te has paralizado.
+
+Tipo=1
+WAV=16
+FXgrh=12
+loops=1
+Paraliza=1
+
+MinSkill=60
+ManaRequerido=450
+
+Target=3
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO25]
+Nombre=Apocalipsis
+Desc=Causa 100 a 200 puntos de daño a la víctima.
+PalabrasMagicas=Rahma Nañarak O'äl
+HechizeroMsg=Has lanzado Apocalipsis sobre
+TargetMsg=te ha lanzado Apocalipsis.
+PropioMsg=Has lanzado Apocalipsis sobre ti.
+Tipo=1
+WAV=27
+FXgrh=13
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=100
+MaxHP=200
+    
+MinSkill=85
+ManaRequerido=800
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO26]
+Nombre=Invocar elemental de fuego
+Desc=Invoca un elemental de fuego
+PalabrasMagicas=Yur'rax
+HechizeroMsg=Has invocado un elemental de fuego
+Tipo=4
+WAV=17
+FXgrh=7
+Invoca=3
+NumNpc=93
+Cant=1
+MinSkill=90
+ManaRequerido=720
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO27]
+Nombre=Invocar elemental de agua
+Desc=Invoca un elemental de agua
+PalabrasMagicas=Aïk'rax
+HechizeroMsg=Has invocado un elemental de agua
+Tipo=4
+WAV=17
+FXgrh=7
+Invoca=3
+NumNpc=92
+Cant=1
+MinSkill=90
+ManaRequerido=720
+Target=4
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO28]
+Nombre=Invocar elemental de tierra
+Desc=Invoca un elemental de tierra
+PalabrasMagicas=Mantra'rax
+HechizeroMsg=Has invocado un elemental de tierra
+Tipo=4
+WAV=17
+FXgrh=7
+Invoca=3
+NumNpc=94
+Cant=1
+MinSkill=90
+ManaRequerido=720
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO29]
+Nombre=Implorar ayuda
+Desc=Invoca tres fuegos fatuos que acudirán en tu ayuda.
+PalabrasMagicas=Ar'Cos Mantra'rax
+HechizeroMsg=¡Has implorado ayuda a los dioses!
+Tipo=4
+WAV=17
+FXgrh=7
+Invoca=3
+NumNpc=89
+Cant=1
+MinSkill=100
+ManaRequerido=1500
+Target=4
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO30]
+Nombre=Ceguera
+Desc=Causa ceguera temporal al objetivo.
+HechizeroMsg=Has cegado a
+TargetMsg=te ha cegado.
+PropioMsg=te has cegado.
+Tipo=2
+WAV=17
+FXgrh=0
+Ceguera=1
+MinSkill=50
+ManaRequerido=520
+Target=1
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO31]
+Nombre=Estupidez
+Desc=Causa desorientación temporal a la víctima.
+HechizeroMsg=Has lanzado Estupidez sobre
+TargetMsg=te ha lanzado Estupidez.
+PropioMsg=Te has lanzado Estupidez.
+Tipo=2
+WAV=17
+FXgrh=0
+Estupidez=1
+MinSkill=30
+ManaRequerido=520
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO32]
+Nombre=Pacificador
+Desc=Solo para GM's.
+PalabrasMagicas=Requiëm ünd Pâcis
+HechizeroMsg=Ajusticiaste a
+TargetMsg=te ajustició.
+PropioMsg=Te ajusticiaste.
+Tipo=1
+WAV=27
+FXgrh=16
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=999
+MaxHP=999
+    
+MinSkill=1
+ManaRequerido=1
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO33]
+Nombre=Látigo de fuego
+Desc=Causa 200 a 400 puntos de daño a la víctima.
+PalabrasMagicas=Rahma Nañarak O'äl
+HechizeroMsg=Has atacado con el látigo de fuego a
+TargetMsg=te ha atacado con el látigo de fuego.
+PropioMsg=Te has atacado con el látigo de fuego.
+Tipo=1
+WAV=27
+FXgrh=13
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=200
+MaxHP=400
+    
+MinSkill=75
+ManaRequerido=950
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO34]
+Nombre=Desvanecimiento
+Desc=Vuelve invisible al objetivo, efecto no permanente.
+PalabrasMagicas=ROH VÙX MAÏA
+HechizeroMsg=Has lanzado Desvanecimiento sobre
+TargetMsg=te ha desvanecido.
+PropioMsg=Te has desvanecido.
+Tipo=2
+WAV=16
+FXgrh=0
+
+Invisibilidad=1
+
+MinSkill=80
+ManaRequerido=350
+
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO35]
+Nombre=Revivir
+Desc=Resucita un usuario muerto.
+PalabrasMagicas=VAHIL NÄT ÛN DÄR
+
+HechizeroMsg=Has revivido a
+TargetMsg=te ha revivido.
+PropioMsg=Te has revivido.
+
+Tipo=2
+WAV=20
+FXgrh=0
+
+Revivir=1
+
+Invoca=0
+NumNpc=0
+
+materializa=0
+itemindex=0
+
+MinSkill=70
+ManaRequerido=250
+
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO36]
+Nombre=Invocar asesinos
+Desc=Invoca la ayuda de los asesinos, tres acudirán en tu ayuda.
+PalabrasMagicas=MOÎ STÜLA DÄrkUH
+HechizeroMsg=Has invocado tres asesinos
+Tipo=4
+WAV=17
+FXgrh=0
+Invoca=1
+NumNpc=531
+Cant=3
+MinSkill=50
+ManaRequerido=100
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO37]
+Nombre=Furia de Gothmog
+Desc=Causa 70 a 90 puntos de daño a la víctima.
+PalabrasMagicas=T'hY Gothmog Nãg
+HechizeroMsg=Has lanzado Furia de Gothmog sobre
+TargetMsg=te ha lanzado Furia de Gothmog.
+PropioMsg=Te has lanzado Furia de Gothmog.
+Tipo=1
+WAV=27
+FXgrh=11
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=70
+MaxHP=90
+    
+MinSkill=75
+ManaRequerido=350
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO38]
+Nombre=Soplo de Valar
+Desc=Aumenta la fuerza y agilidad del usuario objetivo
+PalabrasMagicas=Vala nâg-ikth
+HechizeroMsg=Has lanzado el Soplo de Valar sobre 
+TargetMsg=ha lanzado el Soplo de Valar sobre ti.
+PropioMsg=Has lanzado el Soplo de Valar sobre ti.
+Tipo=1
+WAV=17
+FXgrh=0
+
+SubeFU=1
+MinFU=2
+MaxFU=5
+
+SubeAG=1
+MinAG=2
+MaxAG=5
+
+MinSkill=50
+ManaRequerido=70
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO39]
+Nombre=Apocalipsis II
+Desc=Causa 150 a 250 puntos de daño a la víctima.
+PalabrasMagicas=Rahma Nañarak O'äl-imsên
+HechizeroMsg=Has lanzado Apocalipsis II sobre
+TargetMsg=te ha lanzado Apocalipsis II.
+PropioMsg=Has lanzado Apocalipsis II sobre ti.
+Tipo=1
+WAV=27
+FXgrh=33
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=150
+MaxHP=250
+    
+MinSkill=75
+ManaRequerido=750
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO40]
+Nombre=Onda magnética
+Desc=Paraliza y causa 20 a 30 puntos de daño a la víctima.
+PalabrasMagicas=Lënshêr`´Öhm
+HechizeroMsg=Has lanzado una Onda magnética sobre
+TargetMsg=te ha lanzado una Onda magnética.
+PropioMsg=Has lanzado una Onda magnética sobre ti.
+
+Tipo=6
+WAV=27
+FXgrh=21
+Loops=1
+Resis=1
+Paraliza=1
+
+SubeHP=2
+MinHP=20
+MaxHP=30
+
+MinSkill=65
+ManaRequerido=550
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO41]
+Nombre=Aliento de los Valar
+Desc=Devuelve a la vida al que lo recibe y restaura todos sus puntos de vida.
+PalabrasMagicas=VäLïh-WesTä
+
+HechizeroMsg=Has lanzado el Aliento de los Valar sobre
+TargetMsg=ha lanzado el Aliento de los Valar sobre ti.
+PropioMsg=Te has lanzado el Aliento de los Valar (agonioso).
+
+Tipo=6
+WAV=18
+FXgrh=36
+loops=1
+
+
+Revivir=1
+
+Invoca=0
+NumNpc=0
+
+SubeHP=1
+MinHP=2000
+MaxHP=2000
+
+materializa=0
+itemindex=0
+
+MinSkill=100
+ManaRequerido=100
+
+Target=1
+
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO42]
+Nombre=Curación divina
+Desc=Restaura todos los puntos de vida.
+PalabrasMagicas=VäLï Divinae
+
+HechizeroMsg=Has restaurado todos los puntos de vida de
+TargetMsg=ha restaurado todos tus puntos de vida.
+PropioMsg=Te has restaurado todos los puntos de vida.
+
+Tipo=5
+WAV=18
+FXgrh=9
+loops=1
+
+SubeHP=1
+MinHP=2000
+MaxHP=2000
+    
+MinSkill=100
+ManaRequerido=250
+
+Target=5
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO43]
+Nombre=Destructor
+Desc=Causa 250 a 350 puntos de daño a la víctima.
+PalabrasMagicas=Tah'ma dO'äl-deyâ
+HechizeroMsg=Has lanzado Destructor sobre
+TargetMsg=te ha lanzado Destructor.
+PropioMsg=Has lanzado Destructor sobre ti.
+Tipo=1
+WAV=27 'antes 27
+FXgrh=39
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=250
+MaxHP=350
+    
+MinSkill=70
+ManaRequerido=750
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO44]
+Nombre=Parálisis
+Desc=Paraliza por un momento a la víctima.
+PalabrasMagicas=VOAX DORP
+
+HechizeroMsg=Has paralizado a
+TargetMsg=te ha paralizado.
+PropioMsg=Te has paralizado.
+
+Tipo=2
+WAV=16
+FXgrh=34
+loops=1
+Paraliza=1
+
+MinSkill=50
+ManaRequerido=250
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO45]
+Nombre=Furia de Melkor
+Desc=Causa 75 a 100 puntos de daño a la víctima.
+PalabrasMagicas=T'hY Morgoth Nãg
+HechizeroMsg=Has lanzado Furia de Melkor sobre
+TargetMsg=te ha lanzado Furia de Melkor.
+PropioMsg=Te has lanzado Furia de Melkor.
+Tipo=1
+WAV=27
+FXgrh=11
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=75
+MaxHP=100
+    
+MinSkill=65
+ManaRequerido=200
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO46]
+Nombre=Furia de Lórien
+Desc=Causa 75 a 100 puntos de daño a la víctima.
+PalabrasMagicas=T'hY Lothlorien Nãg
+HechizeroMsg=Has lanzado Furia de Lórien sobre
+TargetMsg=te ha lanzado Furia de Lórien.
+PropioMsg=Te has lanzado Furia de Lórien.
+Tipo=1
+WAV=27
+FXgrh=11
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=75
+MaxHP=100
+    
+MinSkill=65
+ManaRequerido=200
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO47]
+Nombre=Manos de Rey
+Desc=Cura las heridas más graves, las manos del rey son manos que curan.
+PalabrasMagicas=Endorënae Ithûliën
+
+HechizeroMsg=Has curado a
+TargetMsg=te ha curado.
+PropioMsg=Te has curado.
+
+Tipo=1
+WAV=18
+FXgrh=32
+loops=1
+
+SubeHP=1
+MinHP=100
+MaxHP=150
+    
+MinSkill=100
+ManaRequerido=100
+
+Target=1
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO48]
+Nombre=Flecha de Haradrim
+Desc=Causa 50 a 75 puntos de daño a la víctima.
+PalabrasMagicas= Harad
+HechizeroMsg=Has disparado una flecha a
+TargetMsg=te ha disparado una flecha.
+PropioMsg=Te has disparado una flecha.
+Tipo=1
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=50
+MaxHP=75
+    
+MinSkill=75
+ManaRequerido=450
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO49]
+Nombre=Tormenta celestial
+Desc=Causa 125 a 225 puntos de daño a la víctima.
+PalabrasMagicas=Öhm Art-ha Nañarâk
+HechizeroMsg=Has lanzado Tormenta Celestial sobre
+TargetMsg=te ha lanzado Tormenta Celestial.
+PropioMsg=Has lanzado Tormenta Celestial sobre ti.
+Tipo=1
+WAV=27
+FXgrh=13
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=125
+MaxHP=225
+    
+MinSkill=75
+ManaRequerido=800
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO50]
+Nombre=Llama del cielo
+Desc=Causa 200 a 300 puntos de daño a la víctima.
+PalabrasMagicas=Valäe and-un irêb
+HechizeroMsg=Has lanzado Llama del cielo sobre
+TargetMsg=te ha lanzado Llama del cielo.
+PropioMsg=Has lanzado Llama del cielo sobre ti.
+Tipo=1
+WAV=27
+FXgrh=16
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=200
+MaxHP=300
+    
+MinSkill=80
+ManaRequerido=700
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO51]
+Nombre=Sanación
+Desc=Restaura entre 50 y 100 puntos de salud a todos los personajes del área.
+PalabrasMagicas=Santörûm Encänum-ae
+
+HechizeroMsg=Has sanado a
+TargetMsg=te ha curado algunas heridas.
+PropioMsg=Te has curado algunas heridas.
+
+Tipo=5
+WAV=18
+FXgrh=9
+Loops=1
+
+SubeHP=1
+MinHP=50
+MaxHP=100
+    
+MinSkill=100
+ManaRequerido=200
+
+Target=5
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO52]
+Nombre=Ánimos mágicos
+Desc=Restaura toda la energía de los personajes en un área.
+PalabrasMagicas=Advantïs Nak-marêq
+
+HechizeroMsg=Has vitalizado a
+TargetMsg=te ha revitalizado.
+PropioMsg=Te has revitalizado.
+
+Tipo=5
+WAV=18
+FXgrh=13
+Loops=1
+
+SubeSta=1
+MinSta=500
+MaxSta=500
+    
+MinSkill=100
+ManaRequerido=200
+
+Target=5
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO53]
+Nombre=Deshidratación
+Desc=Provoca a todos los personajes de un área que tengan sed inmediatamente.
+PalabrasMagicas=Adhâm Zëlst
+
+HechizeroMsg=Le has lanzado hambre a
+TargetMsg=te ha lanzado el hechizo hambre.
+PropioMsg=Te has lanzado el hechizo hambre.
+
+Tipo=5
+WAV=16
+Loops=1
+Resis=1
+
+SubeSed=2
+MinSed=500
+MaxSed=500
+    
+MinSkill=100
+ManaRequerido=200
+
+Target=5
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO54]
+Nombre=Masacre
+Desc=Causa 60 a 100 puntos de daño a todos los personajes del área.
+PalabrasMagicas=Deh-âmh Völ Pûk
+HechizeroMsg=Has lanzado Masacre sobre
+TargetMsg=te lanzó Masacre.
+PropioMsg=Has lanzado Masacre sobre ti.
+Tipo=5
+WAV=27
+FXgrh=11
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=60
+MaxHP=100
+
+MinSkill=100
+ManaRequerido=1600
+
+Target=5
+
+[HECHIZO55]
+Nombre=Poema al sueño
+Desc=Provoca un sueño momentaneo en la victima.
+PalabrasMagicas= Sueños! Bien pueden ser reflejos troncos de los tesoros de las sombras!
+HechizeroMsg=Has invocado un elemental de fuego
+Tipo=2
+WAV=16
+FXgrh=8
+Loops=1
+MinSkill=50
+Paraliza=1
+EstaRequerido=400
+Target=4
+
+[HECHIZO56]
+Nombre=Poema al despertar
+Desc=Desperta al objetivo.
+PalabrasMagicas=Dormimos, soñé la Tierra del Sur, soñé el Valle entero!
+
+HechizeroMsg=Has despertado a
+TargetMsg=te ha despertado.
+PropioMsg=Te has despertado.
+
+Tipo=2
+WAV=16
+FXgrh=35
+
+RemoverParalisis=1
+
+MinSkill=50
+EstaRequerido=350
+
+Target=3
+
+
+[HECHIZO57]
+Nombre=Poema del vivir
+Desc=Resucita un usuario muerto.
+PalabrasMagicas=Tres cosas hacen revivir el corazón: amor, amistad y la hermosura.
+
+HechizeroMsg=Has resucitado a
+TargetMsg=te ha resucitado.
+PropioMsg=Te has resucitado.
+
+Tipo=2
+WAV=20
+FXgrh=0
+
+Revivir=1
+
+Invoca=0
+NumNpc=0
+
+materializa=0
+itemindex=0
+
+MinSkill=75
+EstaRequerido=500
+
+Target=1
+
+[HECHIZO58]
+Nombre=Poema del fin del mundo
+Desc=Causa 100 a 200 puntos de daño a la víctima.
+PalabrasMagicas=Los cuatro jinetes del apocalipsis se regocijan y se aprestan ante nosotros!.
+HechizeroMsg=Has recitado el poema del fin del mundo sobre
+TargetMsg=te ha recitado un poema del apocalipsis.
+PropioMsg=Has recitado el poema del apocalipsis para ti mismo.
+Tipo=1
+WAV=27
+FXgrh=13
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=100
+MaxHP=200
+    
+MinSkill=70
+EstaRequerido=300
+requieretambor=1
+
+Target=3
+
+
+[HECHIZO59]
+Nombre=Poema al rey
+Desc=Cura las heridas más graves, las manos del rey son manos que curan.
+PalabrasMagicas=Al rey de los silfos contemplo con cetro real y manto undívago.
+
+HechizeroMsg=Has curado a
+TargetMsg=te ha curado.
+PropioMsg=Te has curado.
+
+Tipo=1
+WAV=18
+FXgrh=32
+loops=1
+
+SubeHP=1
+MinHP=100
+MaxHP=150
+requiereflauta=1
+MinSkill=100
+EstaRequerido=550
+
+Target=1
+
+
+[HECHIZO60]
+Nombre=Poema del fin del mundo bajo un sueño
+Desc=Causa 100 a 200 puntos de daño a la víctima.
+PalabrasMagicas=Los cuatro jinetes del apocalipsis se regocijan y se aprestan ante nosotros!. Solo el sueño nos quedará...
+HechizeroMsg=Has recitado el poema del fin del mundo sobre
+TargetMsg=te ha recitado un poema del apocalipsis.
+PropioMsg=Has recitado el poema del apocalipsis para ti mismo.
+Tipo=1
+WAV=27
+FXgrh=13
+Loops=1
+Resis=1
+Paraliza=1
+
+SubeHP=2
+MinHP=100
+MaxHP=200
+    
+MinSkill=70
+EstaRequerido=300
+requierelaud=1
+
+Target=3
+
+[HECHIZO61]
+Nombre=Rompe Almas
+Desc=Solo para GM's.
+PalabrasMagicas=Requiëm ünd Pâcis Almûs De ya
+HechizeroMsg=Ajusticiaste a
+TargetMsg=te ajustició.
+PropioMsg=Te ajusticiaste.
+Tipo=1
+WAV=27
+FXgrh=16
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=9999
+MaxHP=9999
+    
+MinSkill=1
+ManaRequerido=1
+
+Target=3
+
+[HECHIZO62]
+Nombre=Invocar Saruman Loco
+Desc=Invocar Saruman Loco
+PalabrasMagicas=Istar`Rax
+HechizeroMsg=¡Aparece un peligroso enemigo!
+Tipo=4
+WAV=17
+FXgrh=7
+Invoca=1
+NumNpc=619
+Cant=1
+MinSkill=0
+ManaRequerido=0
+Target=4
+
+
+[HECHIZO63]
+Nombre=Teleport a Intermundia
+Desc=Teleport a Intermundia
+PalabrasMagicas=Corpûs Nak-marêq
+
+HechizeroMsg=Has teletransportado a 
+TargetMsg=te ha teletransportado.
+PropioMsg=Te has teletransportado.
+
+Tipo=2
+Target=1
+WAV=18
+FXgrh=0
+Loops=1
+Teletransporta=1
+
+    
+MinSkill=100
+ManaRequerido=2500
+
+
+
+
+

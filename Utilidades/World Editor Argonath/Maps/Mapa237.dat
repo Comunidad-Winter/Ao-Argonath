@@ -1,0 +1,16 @@
+[Mapa141]
+Name=Dungeon
+MusicNum=15-1
+StartPos=0-0-0
+Terreno=BOSQUE
+Zona=DUNGEON
+Restringir=No
+[MAPA237]
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0
+BackUp= 0
+Pk=0
+Zona=DUNGEON
+Restringir=No

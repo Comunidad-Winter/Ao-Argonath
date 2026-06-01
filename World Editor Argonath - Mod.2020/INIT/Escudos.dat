@@ -1,0 +1,130 @@
+[INIT]
+
+NumEscudos=19
+
+'escudo imperial
+[ESC1]
+Dir1=4727 'norte
+Dir2=4729
+Dir3=4726
+Dir4=4728 'sur
+
+'escudo celestial
+[ESC3]
+Dir1=13141
+Dir2=13143
+Dir3=13140
+Dir4=13142
+
+'escudo de oro
+[ESC4]
+Dir1=13167
+Dir2=13169
+Dir3=13166
+Dir4=13168
+
+'escudo de tortuga
+[ESC5]
+Dir1=13193
+Dir2=13195
+Dir3=13192
+Dir4=13194
+
+'escudo real
+[ESC6]
+Dir1=13115
+Dir2=13117
+Dir3=13114
+Dir4=13116
+
+'Escudo águila
+[ESC7]
+Dir1=5535 'norte
+Dir2=5537
+Dir3=5534
+Dir4=5536 'sur
+
+'Escudo inglés
+[ESC8]
+Dir1=5561 'norte
+Dir2=5563
+Dir3=5560
+Dir4=5562 'sur
+
+'Escudo de Gondor
+[ESC9]
+Dir1=6810 'norte
+Dir2=6812
+Dir3=6809
+Dir4=6811 'sur
+
+'Escudo navarro
+[ESC10]
+Dir1=6836 'norte
+Dir2=6838
+Dir3=6835
+Dir4=6837 'sur
+
+'Escudo león
+[ESC11]
+Dir1=6862 'norte
+Dir2=6864
+Dir3=6861
+Dir4=6863 'sur
+
+'Escudo Santiago
+[ESC12]
+Dir1=6888 'norte
+Dir2=6890
+Dir3=6887
+Dir4=6889 'sur
+
+'Escudo San Juan
+[ESC13]
+Dir1=6914 'norte
+Dir2=6916
+Dir3=6913
+Dir4=6915 'sur
+
+'Escudo de tortuga
+[ESC14]
+Dir1=13602 'norte
+Dir2=13604
+Dir3=13601
+Dir4=13603 'sur
+
+
+'Escudo torre
+[ESC15]
+Dir1=13909
+Dir2=13911
+Dir3=13908
+Dir4=13910
+
+'Escudo rojo
+[ESC16]
+Dir1=13935
+Dir2=13937
+Dir3=13934
+Dir4=13936
+
+'Escudo de escamas de dragón rojo
+[ESC17]
+Dir1=13987
+Dir2=13989
+Dir3=13986
+Dir4=13988
+
+'Escudo de diamante
+[ESC18]
+Dir1=14013
+Dir2=14015
+Dir3=14012
+Dir4=14014
+
+'Escudo heráldico
+[ESC19]
+Dir1=17009
+Dir2=17011
+Dir3=17008
+Dir4=17010

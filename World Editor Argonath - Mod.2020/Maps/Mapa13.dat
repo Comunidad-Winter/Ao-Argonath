@@ -1,0 +1,13 @@
+[Mapa13]
+Name=Desierto norte
+MusicNum=1
+StartPos=0-0-0
+Terreno=DESIERTO
+Zona=CAMPO
+Restringir=No
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0
+BackUp= 0
+Pk=0

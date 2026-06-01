@@ -1,0 +1,955 @@
+13/01/2005 14:05:04 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~29561 Nom:UI:6 N: 9 D: Subscript out of range
+13/01/2005 14:06:01 HandleData. CadOri:/tom~25016 Nom:RekusUI:5 N: 9 D: Subscript out of range
+13/01/2005 14:16:07 HandleData. CadOri:/tom~40792 Nom:RekusUI:4 N: 9 D: Subscript out of range
+13/01/2005 14:21:50 HandleData. CadOri:/tom~39725 Nom:RekusUI:4 N: 9 D: Subscript out of range
+13/01/2005 14:24:22 HandleData. CadOri:/tom~58133 Nom:RekusUI:4 N: 9 D: Subscript out of range
+13/01/2005 19:34:52 HandleData. CadOri:/tom~56686 Nom:RekusUI:18 N: 9 D: Subscript out of range
+13/01/2005 20:28:45 HandleData. CadOri:/respuesta azules~16475 Nom:RekusUI:11 N: 9 D: Subscript out of range
+13/01/2005 20:56:41 HandleData. CadOri:AT~142 Nom:RedfenixUI:5 N: 9 D: Subscript out of range
+13/01/2005 21:33:40 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,370?xK“ŽÔ± øKí>½Þ~21471 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:33:49 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,63?xK“ŽÔ± øKí>½Þ~60409 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:04 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~86060 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:05 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,22?xK“ŽÔ± øKí>½Þ~20544 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:06 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,243?xK“ŽÔ± øKí>½Þ~97330 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:07 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,517?xK“ŽÔ± øKí>½Þ~74886 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:07 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,370?xK“ŽÔ± øKí>½Þ~5680 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:15 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,550?xK“ŽÔ± øKí>½Þ~84614 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:21 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~5404 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:34:23 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,370?xK“ŽÔ± øKí>½Þ~4331 Nom:UI:13 N: 9 D: Subscript out of range
+13/01/2005 21:38:55 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+13/01/2005 21:38:55 Error en TIMER_AI_Timer  mapa:0
+13/01/2005 21:38:55 Error en MuereNpc
+13/01/2005 21:40:42 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,90?xK“ŽÔ± øKí>½Þ~29863 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:40:44 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~2408 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:11 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,306?xK“ŽÔ± øKí>½Þ~76892 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:14 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,190?xK“ŽÔ± øKí>½Þ~73272 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:14 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,63?xK“ŽÔ± øKí>½Þ~70118 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:15 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,243?xK“ŽÔ± øKí>½Þ~91784 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:16 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,370?xK“ŽÔ± øKí>½Þ~7542 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:16 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,684?xK“ŽÔ± øKí>½Þ~75402 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:17 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,90?xK“ŽÔ± øKí>½Þ~43353 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:17 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,136?xK“ŽÔ± øKí>½Þ~18836 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:18 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~42589 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:18 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,198?xK“ŽÔ± øKí>½Þ~84960 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:19 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,63?xK“ŽÔ± øKí>½Þ~61196 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:19 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,198?xK“ŽÔ± øKí>½Þ~82868 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:20 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~2950 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:20 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,405?xK“ŽÔ± øKí>½Þ~75033 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:21 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,468?xK“ŽÔ± øKí>½Þ~11603 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:21 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,306?xK“ŽÔ± øKí>½Þ~4840 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:22 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,124?xK“ŽÔ± øKí>½Þ~32688 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:23 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,198?xK“ŽÔ± øKí>½Þ~13367 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:23 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,280?xK“ŽÔ± øKí>½Þ~35792 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:24 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,468?xK“ŽÔ± øKí>½Þ~47446 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:24 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,280?xK“ŽÔ± øKí>½Þ~41032 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:24 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,517?xK“ŽÔ± øKí>½Þ~72122 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:25 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,405?xK“ŽÔ± øKí>½Þ~33518 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:25 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,684?xK“ŽÔ± øKí>½Þ~9665 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:41:26 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,280?xK“ŽÔ± øKí>½Þ~43840 Nom:UI:5 N: 9 D: Subscript out of range
+13/01/2005 21:47:24 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,198?xK“ŽÔ± øKí>½Þ~21323 Nom:UI:5 N: 9 D: Subscript out of range
+14/01/2005 0:42:22 HandleData. CadOri:AT~14587 Nom:DestroyerUI:3 N: 6 D: Overflow
+14/01/2005 0:42:33 HandleData. CadOri:AT~12041 Nom:DestroyerUI:3 N: 6 D: Overflow
+14/01/2005 0:43:01 HandleData. CadOri:AT~66119 Nom:DestroyerUI:3 N: 6 D: Overflow
+14/01/2005 0:48:00 HandleData. CadOri:AT~24795 Nom:DestroyerUI:3 N: 6 D: Overflow
+14/01/2005 0:48:20 HandleData. CadOri:AT~14270 Nom:DestroyerUI:3 N: 6 D: Overflow
+14/01/2005 0:59:12 HandleData. CadOri:AT~35626 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 0:59:23 HandleData. CadOri:AT~38943 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:13:46 HandleData. CadOri:AT~59546 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:14:20 HandleData. CadOri:AT~92317 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:14:27 HandleData. CadOri:AT~41874 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:27:47 HandleData. CadOri:AT~44690 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:27:54 HandleData. CadOri:AT~59251 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:30:21 HandleData. CadOri:AT~19243 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:50:49 HandleData. CadOri:AT~92297 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 1:59:28 HandleData. CadOri:AT~70409 Nom:DestroyerUI:2 N: 6 D: Overflow
+14/01/2005 2:06:27 HandleData. CadOri:AT~7171 Nom:DestroyerUI:1 N: 6 D: Overflow
+14/01/2005 2:07:16 HandleData. CadOri:AT~31170 Nom:DestroyerUI:1 N: 6 D: Overflow
+14/01/2005 2:07:43 HandleData. CadOri:AT~62947 Nom:DestroyerUI:1 N: 6 D: Overflow
+14/01/2005 2:08:10 HandleData. CadOri:AT~97121 Nom:DestroyerUI:7 N: 6 D: Overflow
+14/01/2005 2:15:56 HandleData. CadOri:AT~88929 Nom:DestroyerUI:7 N: 6 D: Overflow
+14/01/2005 13:29:13 HandleData. CadOri:OLOGINDRaken,247d993a8167a8d84a5a04c96c00db33,1.1.1,198?xK“ŽÔ± øKí>½Þ~80322 Nom:UI:8 N: 9 D: Subscript out of range
+14/01/2005 13:29:16 HandleData. CadOri:OLOGINDRaken,247d993a8167a8d84a5a04c96c00db33,1.1.1,175?xK“ŽÔ± øKí>½Þ~1354 Nom:UI:8 N: 9 D: Subscript out of range
+14/01/2005 14:18:21 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+14/01/2005 14:18:21 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+14/01/2005 14:18:21 Error en MuereNpc
+14/01/2005 14:38:51 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+14/01/2005 14:38:51 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+14/01/2005 14:38:51 Error en MuereNpc
+14/01/2005 15:22:35 NPCAI Gallo salvaje 0 0 mapa:146 x:86 y:9 Mov:4 TargU:5 TargN:0
+14/01/2005 17:29:37 HandleData. CadOri:WLC60,21,2~81573 Nom:TulkasUI:19 N: 6 D: Overflow
+14/01/2005 17:31:23 HandleData. CadOri:WLC60,20,2~49575 Nom:TulkasUI:19 N: 6 D: Overflow
+14/01/2005 18:56:56 NPCAI Serpiente 0 0 mapa:56 x:13 y:29 Mov:4 TargU:21 TargN:0
+14/01/2005 18:56:58 NPCAI Goblin 0 0 mapa:56 x:13 y:29 Mov:4 TargU:21 TargN:0
+14/01/2005 18:57:04 NPCAI Serpiente 0 0 mapa:56 x:18 y:28 Mov:3 TargU:21 TargN:0
+14/01/2005 18:57:09 NPCAI Hormiga 0 0 mapa:56 x:17 y:22 Mov:3 TargU:21 TargN:0
+14/01/2005 18:57:17 NPCAI Serpiente 0 0 mapa:56 x:17 y:20 Mov:3 TargU:21 TargN:0
+14/01/2005 19:36:09 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,175?xK“ŽÔ± øKí>½Þ~65075 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:11 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,301?xK“ŽÔ± øKí>½Þ~53275 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:12 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,370?xK“ŽÔ± øKí>½Þ~69305 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:13 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,280?xK“ŽÔ± øKí>½Þ~77118 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:14 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,280?xK“ŽÔ± øKí>½Þ~45118 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:14 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,90?xK“ŽÔ± øKí>½Þ~87894 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:15 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,136?xK“ŽÔ± øKí>½Þ~95884 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:15 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,136?xK“ŽÔ± øKí>½Þ~29564 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:16 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~41101 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:17 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,301?xK“ŽÔ± øKí>½Þ~84249 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:17 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,90?xK“ŽÔ± øKí>½Þ~47636 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:20 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,198?xK“ŽÔ± øKí>½Þ~64943 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:21 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,205?xK“ŽÔ± øKí>½Þ~48138 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:21 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,243?xK“ŽÔ± øKí>½Þ~56847 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 19:36:22 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,205?xK“ŽÔ± øKí>½Þ~4939 Nom:UI:25 N: 9 D: Subscript out of range
+14/01/2005 20:12:52 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+14/01/2005 20:12:52 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+14/01/2005 20:12:52 Error en MuereNpc
+14/01/2005 20:13:14 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+14/01/2005 20:13:14 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+14/01/2005 20:13:14 Error en MuereNpc
+14/01/2005 20:13:41 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+14/01/2005 20:13:41 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+14/01/2005 20:13:41 Error en MuereNpc
+14/01/2005 20:14:02 HandleData. CadOri:AT~93634 Nom:WoferUI:19 N: 9 D: Subscript out of range
+14/01/2005 20:14:15 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+14/01/2005 20:14:15 Error en TIMER_AI_Timer  mapa:0
+14/01/2005 20:14:15 Error en MuereNpc
+14/01/2005 20:14:22 HandleData. CadOri:AT~18672 Nom:WoferUI:19 N: 9 D: Subscript out of range
+14/01/2005 20:14:49 HandleData. CadOri:AT~24392 Nom:WoferUI:19 N: 9 D: Subscript out of range
+14/01/2005 22:01:32 NPCAI Serpiente 0 0 mapa:80 x:71 y:34 Mov:3 TargU:10 TargN:0
+15/01/2005 1:49:30 HandleData. CadOri:/tom~57786 Nom:RekusUI:4 N: 9 D: Subscript out of range
+15/01/2005 1:55:50 HandleData. CadOri:/respuesta dernhelm~88349 Nom:RekusUI:4 N: 9 D: Subscript out of range
+15/01/2005 2:25:38 HandleData. CadOri:/jugar numero~63692 Nom:AkosUI:11 N: 13 D: Type mismatch
+15/01/2005 2:26:00 HandleData. CadOri:/jugar numero~91584 Nom:AkosUI:11 N: 13 D: Type mismatch
+15/01/2005 7:55:53 HandleData. CadOri:/pieles~69088 Nom:HansUI:6 N: 9 D: Subscript out of range
+15/01/2005 10:01:06 HandleData. CadOri:/tom~12075 Nom:BlackFenixUI:3 N: 9 D: Subscript out of range
+15/01/2005 10:01:37 HandleData. CadOri:/tom~56546 Nom:BlackFenixUI:3 N: 9 D: Subscript out of range
+15/01/2005 13:22:23 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+15/01/2005 13:22:23 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+15/01/2005 13:22:23 Error en MuereNpc
+15/01/2005 14:00:42 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+15/01/2005 14:00:42 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+15/01/2005 14:00:42 Error en MuereNpc
+15/01/2005 14:01:07 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,25?xK“ŽÔ± øKí>½Þ~7023 Nom:UI:17 N: 9 D: Subscript out of range
+15/01/2005 14:01:09 HandleData. CadOri:OLOGINDraken,247d993a8167a8d84a5a04c96c00db33,1.1.1,306?xK“ŽÔ± øKí>½Þ~9552 Nom:UI:17 N: 9 D: Subscript out of range
+15/01/2005 15:05:20 HandleData. CadOri:WLC48,23,2~49151 Nom:DascebUI:6 N: 6 D: Overflow
+15/01/2005 15:07:44 HandleData. CadOri:WLC50,23,2~52495 Nom:DascebUI:6 N: 6 D: Overflow
+15/01/2005 15:07:58 HandleData. CadOri:WLC49,21,2~66340 Nom:NeOUI:10 N: 6 D: Overflow
+15/01/2005 15:10:00 HandleData. CadOri:WLC53,23,2~34967 Nom:NeOUI:5 N: 6 D: Overflow
+15/01/2005 15:10:14 HandleData. CadOri:WLC51,20,2~97286 Nom:NeOUI:5 N: 6 D: Overflow
+15/01/2005 15:18:25 HandleData. CadOri:WLC56,25,2~96606 Nom:DascebUI:6 N: 6 D: Overflow
+15/01/2005 19:44:06 NPCAI Tulkas Oscuro 0 0 mapa:56 x:25 y:46 Mov:3 TargU:18 TargN:0
+15/01/2005 22:29:27 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+15/01/2005 22:29:27 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+15/01/2005 22:29:27 Error en MuereNpc
+15/01/2005 23:17:29 NPCAI Gallo salvaje 0 0 mapa:86 x:76 y:86 Mov:4 TargU:1 TargN:0
+15/01/2005 23:36:05 Error en EraseUserchar
+15/01/2005 23:36:15 Error en EraseUserchar
+15/01/2005 23:57:27 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+15/01/2005 23:57:27 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+15/01/2005 23:57:27 Error en MuereNpc
+15/01/2005 23:59:12 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+15/01/2005 23:59:12 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+15/01/2005 23:59:12 Error en MuereNpc
+16/01/2005 0:51:12 HandleData. CadOri:AT~29661 Nom:haradrakUI:10 N: 9 D: Subscript out of range
+16/01/2005 2:14:39 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 2:14:39 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 2:14:39 Error en MuereNpc
+16/01/2005 3:30:45 HandleData. CadOri:/jugar numero~16197 Nom:deudedeuUI:7 N: 13 D: Type mismatch
+16/01/2005 3:31:33 HandleData. CadOri:/jugar numero 340~1167 Nom:deudedeuUI:7 N: 13 D: Type mismatch
+16/01/2005 4:48:49 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 4:48:49 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 4:48:49 Error en MuereNpc
+16/01/2005 4:52:19 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 4:52:19 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 4:52:19 Error en MuereNpc
+16/01/2005 10:18:08 HandleData. CadOri:WLC69,66,2~93936 Nom:NagorahUI:5 N: 6 D: Overflow
+16/01/2005 11:06:44 HandleData. CadOri:OLOGINDRaken,247d993a8167a8d84a5a04c96c00db33,1.1.1,826?xK“ŽÔ± øKí>½Þ~14245 Nom:UI:1 N: 9 D: Subscript out of range
+16/01/2005 11:06:47 HandleData. CadOri:OLOGINDRaken,247d993a8167a8d84a5a04c96c00db33,1.1.1,319?xK“ŽÔ± øKí>½Þ~27747 Nom:UI:1 N: 9 D: Subscript out of range
+16/01/2005 11:20:23 NPCAI Serpiente 0 0 mapa:146 x:12 y:50 Mov:4 TargU:2 TargN:0
+16/01/2005 11:44:15 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 11:44:15 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 11:44:15 Error en MuereNpc
+16/01/2005 11:50:18 HandleData. CadOri:WLC53,87,2~51825 Nom:NagorahUI:3 N: 6 D: Overflow
+16/01/2005 11:51:01 HandleData. CadOri:WLC53,87,2~34353 Nom:NagorahUI:3 N: 6 D: Overflow
+16/01/2005 13:11:19 NPCAI Lobo 0 0 mapa:150 x:40 y:28 Mov:3 TargU:16 TargN:0
+16/01/2005 13:11:30 NPCAI Tortuga gigante 0 0 mapa:150 x:39 y:35 Mov:3 TargU:16 TargN:0
+16/01/2005 13:11:40 NPCAI Tortuga gigante 0 0 mapa:150 x:34 y:35 Mov:3 TargU:16 TargN:0
+16/01/2005 13:11:43 NPCAI Duende 0 0 mapa:150 x:37 y:36 Mov:3 TargU:16 TargN:0
+16/01/2005 14:43:05 HandleData. CadOri:/tom~88345 Nom:LandraxUI:2 N: 9 D: Subscript out of range
+16/01/2005 14:58:08 NPCAI Gallo salvaje 0 0 mapa:146 x:10 y:13 Mov:3 TargU:9 TargN:0
+16/01/2005 14:58:08 NPCAI Serpiente 0 0 mapa:146 x:9 y:12 Mov:3 TargU:9 TargN:0
+16/01/2005 15:13:09 HandleData. CadOri:WLC47,30,2~43982 Nom:DaRkYUI:1 N: 6 D: Overflow
+16/01/2005 16:26:39 HandleData. CadOri:AT~20471 Nom:DaRkYUI:3 N: 9 D: Subscript out of range
+16/01/2005 17:20:28 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 17:20:28 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 17:20:28 Error en MuereNpc
+16/01/2005 17:27:15 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 17:27:15 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 17:27:15 Error en MuereNpc
+16/01/2005 18:25:34 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 18:25:34 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 18:25:34 Error en MuereNpc
+16/01/2005 18:44:40 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 18:44:40 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 18:44:40 Error en MuereNpc
+16/01/2005 18:48:23 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 18:48:23 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 18:48:23 Error en MuereNpc
+16/01/2005 18:53:40 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 18:53:40 Error en TIMER_AI_Timer  mapa:0
+16/01/2005 18:53:40 Error en MuereNpc
+16/01/2005 18:54:50 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 18:54:50 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 18:54:50 Error en MuereNpc
+16/01/2005 18:56:42 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 18:56:42 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 18:56:42 Error en MuereNpc
+16/01/2005 19:01:04 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+16/01/2005 19:01:04 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+16/01/2005 19:01:04 Error en MuereNpc
+16/01/2005 23:31:05 HandleData. CadOri:/jugar numero~31583 Nom:KiffiUI:1 N: 13 D: Type mismatch
+16/01/2005 23:31:26 HandleData. CadOri:/jugar nuemero~73242 Nom:kiffiUI:1 N: 13 D: Type mismatch
+16/01/2005 23:31:56 HandleData. CadOri:/jugar numero~31665 Nom:KiffIUI:2 N: 13 D: Type mismatch
+17/01/2005 8:12:00 NPCAI Tulkas Oscuro 0 0 mapa:103 x:32 y:14 Mov:3 TargU:0 TargN:0
+17/01/2005 8:12:17 NPCAI Tulkas Oscuro 0 0 mapa:103 x:52 y:21 Mov:3 TargU:0 TargN:0
+17/01/2005 8:12:21 NPCAI Tulkas Oscuro 0 0 mapa:103 x:41 y:7 Mov:3 TargU:0 TargN:0
+17/01/2005 16:09:43 HandleData. CadOri:/tom~33150 Nom:orinUI:8 N: 9 D: Subscript out of range
+17/01/2005 16:46:28 HandleData. CadOri:/jugar numero~78898 Nom:MithrandirUI:9 N: 13 D: Type mismatch
+17/01/2005 16:46:50 HandleData. CadOri:/jugar numero~14470 Nom:MithrandirUI:9 N: 13 D: Type mismatch
+17/01/2005 16:47:13 HandleData. CadOri:/jugar numero~94666 Nom:MithrandirUI:9 N: 13 D: Type mismatch
+17/01/2005 17:42:33 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+17/01/2005 17:42:33 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+17/01/2005 17:42:33 Error en MuereNpc
+17/01/2005 18:37:24 HandleData. CadOri:/jugar numero~51298 Nom:KiffiUI:23 N: 13 D: Type mismatch
+17/01/2005 20:32:04 HandleData. CadOri:AT~6594 Nom:HarzUI:15 N: 9 D: Subscript out of range
+17/01/2005 21:18:31 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+17/01/2005 21:18:31 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+17/01/2005 21:18:31 Error en MuereNpc
+17/01/2005 21:36:38 HandleData. CadOri:AT~62765 Nom:BarsinUI:25 N: 9 D: Subscript out of range
+17/01/2005 23:22:06 HandleData. CadOri:AT~38056 Nom:LandraxUI:15 N: 9 D: Subscript out of range
+18/01/2005 2:03:48 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+18/01/2005 2:03:48 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+18/01/2005 2:03:48 Error en MuereNpc
+18/01/2005 20:12:08 HandleData. CadOri:AT~21238 Nom:MistickUI:4 N: 9 D: Subscript out of range
+18/01/2005 20:51:41 Error en tiraroro
+18/01/2005 21:16:55 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+18/01/2005 21:16:55 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+18/01/2005 21:16:55 Error en MuereNpc
+18/01/2005 21:46:21 Error en EraseUserchar
+18/01/2005 22:29:14 HandleData. CadOri:AT~52979 Nom:sumianUI:4 N: 9 D: Subscript out of range
+19/01/2005 0:48:16 NPCAI Gallo salvaje 0 0 mapa:86 x:24 y:71 Mov:3 TargU:3 TargN:0
+19/01/2005 0:49:00 NPCAI Gallo salvaje 0 0 mapa:86 x:36 y:61 Mov:3 TargU:3 TargN:0
+19/01/2005 0:49:27 NPCAI Murcielago 0 0 mapa:86 x:62 y:34 Mov:3 TargU:6 TargN:0
+19/01/2005 0:49:44 NPCAI Murcielago 0 0 mapa:86 x:79 y:46 Mov:3 TargU:3 TargN:0
+19/01/2005 0:49:48 NPCAI Serpiente 0 0 mapa:86 x:75 y:48 Mov:3 TargU:3 TargN:0
+19/01/2005 0:49:49 NPCAI Gallo salvaje 0 0 mapa:86 x:75 y:48 Mov:4 TargU:22 TargN:0
+19/01/2005 0:49:49 NPCAI Murcielago 0 0 mapa:86 x:75 y:48 Mov:3 TargU:3 TargN:0
+19/01/2005 0:49:50 NPCAI Lobo 0 0 mapa:86 x:75 y:48 Mov:3 TargU:3 TargN:0
+19/01/2005 0:49:51 NPCAI Escorpion 0 0 mapa:86 x:75 y:48 Mov:3 TargU:3 TargN:0
+19/01/2005 2:16:47 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+19/01/2005 2:16:47 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+19/01/2005 2:16:47 Error en MuereNpc
+19/01/2005 10:30:55 NPCAI Tortuga gigante 0 0 mapa:78 x:38 y:69 Mov:3 TargU:10 TargN:2913
+19/01/2005 10:31:24 NPCAI Tortuga gigante 0 0 mapa:78 x:52 y:44 Mov:4 TargU:1 TargN:0
+19/01/2005 10:31:52 NPCAI Tortuga gigante 0 0 mapa:78 x:52 y:49 Mov:9 TargU:1 TargN:2908
+19/01/2005 10:32:05 NPCAI Demonio 0 0 mapa:78 x:53 y:41 Mov:10 TargU:1 TargN:0
+19/01/2005 10:32:09 NPCAI Demonio 0 0 mapa:78 x:58 y:37 Mov:10 TargU:1 TargN:0
+19/01/2005 10:32:59 NPCAI Tortuga gigante 0 0 mapa:78 x:73 y:23 Mov:3 TargU:1 TargN:0
+19/01/2005 10:33:16 NPCAI Tortuga gigante 0 0 mapa:78 x:38 y:32 Mov:3 TargU:1 TargN:0
+19/01/2005 10:33:57 NPCAI Bandido 0 0 mapa:36 x:10 y:81 Mov:3 TargU:11 TargN:0
+19/01/2005 10:34:08 NPCAI Bandido 0 0 mapa:36 x:20 y:74 Mov:3 TargU:1 TargN:0
+19/01/2005 14:25:56 NPCAI Tulkas Oscuro 0 0 mapa:103 x:32 y:14 Mov:3 TargU:0 TargN:0
+19/01/2005 15:37:32 HandleData. CadOri:/jugar numero~28191 Nom:DanteUI:7 N: 13 D: Type mismatch
+19/01/2005 16:39:00 HandleData. CadOri:AT~13495 Nom:RedfenixUI:13 N: 9 D: Subscript out of range
+19/01/2005 17:38:47 HandleData. CadOri:AT~54452 Nom:RedfenixUI:13 N: 9 D: Subscript out of range
+19/01/2005 17:41:54 HandleData. CadOri:AT~70659 Nom:SoniCUI:7 N: 9 D: Subscript out of range
+19/01/2005 17:51:13 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+19/01/2005 17:51:13 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+19/01/2005 17:51:13 Error en MuereNpc
+19/01/2005 20:06:26 NPCAI Gallo salvaje 0 0 mapa:80 x:66 y:31 Mov:3 TargU:16 TargN:0
+19/01/2005 20:07:22 NPCAI Serpiente 0 0 mapa:80 x:29 y:8 Mov:3 TargU:16 TargN:0
+19/01/2005 20:07:31 NPCAI Gallo salvaje 0 0 mapa:80 x:29 y:11 Mov:4 TargU:16 TargN:0
+19/01/2005 20:07:57 NPCAI Serpiente 0 0 mapa:80 x:29 y:38 Mov:3 TargU:16 TargN:0
+19/01/2005 20:08:20 NPCAI Gallo salvaje 0 0 mapa:80 x:9 y:34 Mov:4 TargU:16 TargN:0
+19/01/2005 20:08:31 NPCAI Gallo salvaje 0 0 mapa:80 x:14 y:30 Mov:4 TargU:16 TargN:0
+19/01/2005 20:08:48 NPCAI Gallo salvaje 0 0 mapa:80 x:78 y:26 Mov:4 TargU:16 TargN:0
+19/01/2005 20:09:12 NPCAI Gallo salvaje 0 0 mapa:80 x:41 y:22 Mov:3 TargU:16 TargN:0
+19/01/2005 21:17:12 NPCAI Tortuga gigante 0 0 mapa:55 x:71 y:50 Mov:3 TargU:25 TargN:0
+19/01/2005 21:17:26 NPCAI Gallo salvaje 0 0 mapa:146 x:11 y:67 Mov:3 TargU:25 TargN:0
+19/01/2005 21:32:28 NPCAI Tortuga gigante 0 0 mapa:78 x:54 y:12 Mov:3 TargU:25 TargN:0
+20/01/2005 1:49:01 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+20/01/2005 1:49:01 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+20/01/2005 1:49:01 Error en MuereNpc
+20/01/2005 3:42:55 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+20/01/2005 3:42:55 Error en TIMER_AI_Timer  mapa:0
+20/01/2005 3:42:55 Error en MuereNpc
+20/01/2005 7:51:49 NPCAI Hormiga 0 0 mapa:35 x:80 y:89 Mov:3 TargU:4 TargN:0
+20/01/2005 7:51:56 NPCAI Escorpion 0 0 mapa:35 x:79 y:78 Mov:3 TargU:6 TargN:0
+20/01/2005 7:53:09 NPCAI Araña gigante 0 0 mapa:36 x:20 y:21 Mov:4 TargU:6 TargN:0
+20/01/2005 7:53:32 NPCAI Bandido 0 0 mapa:36 x:24 y:37 Mov:4 TargU:3 TargN:0
+20/01/2005 12:36:35 HandleData. CadOri:AT~55639 Nom:rapsodiaUI:5 N: 9 D: Subscript out of range
+20/01/2005 12:37:00 HandleData. CadOri:AT~48834 Nom:rapsodiaUI:4 N: 9 D: Subscript out of range
+20/01/2005 12:37:31 HandleData. CadOri:AT~98443 Nom:rapsodiaUI:4 N: 9 D: Subscript out of range
+20/01/2005 15:07:16 NPCAI Murcielago 0 0 mapa:86 x:19 y:23 Mov:3 TargU:22 TargN:0
+20/01/2005 15:09:47 NPCAI Murcielago 0 0 mapa:86 x:80 y:18 Mov:3 TargU:4 TargN:0
+20/01/2005 15:10:25 NPCAI Escorpion 0 0 mapa:86 x:83 y:24 Mov:3 TargU:23 TargN:0
+20/01/2005 15:10:30 NPCAI Murcielago 0 0 mapa:86 x:83 y:30 Mov:3 TargU:4 TargN:0
+20/01/2005 15:14:24 NPCAI Murcielago 0 0 mapa:86 x:75 y:60 Mov:3 TargU:4 TargN:0
+20/01/2005 15:14:32 NPCAI Murcielago 0 0 mapa:86 x:75 y:50 Mov:3 TargU:4 TargN:0
+20/01/2005 15:14:36 NPCAI Murcielago 0 0 mapa:86 x:75 y:53 Mov:3 TargU:4 TargN:0
+20/01/2005 15:42:42 Error en EraseUserchar
+20/01/2005 18:49:37 HandleData. CadOri:/acc 551 20~59017 Nom:GothmoGUI:2 N: 6 D: Overflow
+20/01/2005 19:28:54 HandleData. CadOri:WLC14,36,2~41434 Nom:TulkasUI:3 N: 6 D: Overflow
+20/01/2005 19:29:19 HandleData. CadOri:WLC14,37,2~6162 Nom:TulkasUI:3 N: 6 D: Overflow
+20/01/2005 19:34:56 HandleData. CadOri:WLC27,61,2~6890 Nom:gothmogUI:2 N: 6 D: Overflow
+20/01/2005 19:36:26 HandleData. CadOri:WLC14,36,2~20295 Nom:GothmogUI:2 N: 6 D: Overflow
+20/01/2005 19:40:53 HandleData. CadOri:WLC14,36,2~68657 Nom:gothmogUI:2 N: 6 D: Overflow
+20/01/2005 20:55:28 HandleData. CadOri:WLC30,70,2~68081 Nom:TulkasUI:16 N: 6 D: Overflow
+20/01/2005 22:34:59 NPCAI Gallo salvaje 0 0 mapa:86 x:20 y:28 Mov:3 TargU:16 TargN:0
+20/01/2005 22:35:10 NPCAI Murcielago 0 0 mapa:86 x:20 y:25 Mov:3 TargU:16 TargN:0
+20/01/2005 22:35:11 NPCAI Murcielago 0 0 mapa:86 x:20 y:25 Mov:3 TargU:16 TargN:0
+20/01/2005 22:35:47 NPCAI Murcielago 0 0 mapa:86 x:37 y:17 Mov:3 TargU:16 TargN:0
+20/01/2005 22:35:55 NPCAI Murcielago 0 0 mapa:86 x:42 y:18 Mov:3 TargU:16 TargN:0
+20/01/2005 22:36:24 NPCAI Murcielago 0 0 mapa:86 x:47 y:22 Mov:3 TargU:16 TargN:0
+20/01/2005 22:36:30 NPCAI Murcielago 0 0 mapa:86 x:47 y:23 Mov:3 TargU:17 TargN:0
+20/01/2005 22:40:05 NPCAI Murcielago 0 0 mapa:86 x:45 y:26 Mov:3 TargU:16 TargN:0
+20/01/2005 22:40:07 NPCAI Murcielago 0 0 mapa:86 x:45 y:25 Mov:3 TargU:16 TargN:0
+20/01/2005 22:44:18 NPCAI Gallo salvaje 0 0 mapa:86 x:46 y:18 Mov:3 TargU:5 TargN:0
+20/01/2005 22:44:27 NPCAI Murcielago 0 0 mapa:86 x:24 y:18 Mov:3 TargU:5 TargN:0
+20/01/2005 22:44:28 NPCAI Murcielago 0 0 mapa:86 x:24 y:18 Mov:3 TargU:5 TargN:0
+20/01/2005 22:53:33 NPCAI Lobo 0 2633 mapa:63 x:59 y:48 Mov:3 TargU:1 TargN:0
+20/01/2005 22:53:39 NPCAI Lobo 0 2633 mapa:63 x:65 y:42 Mov:3 TargU:1 TargN:0
+20/01/2005 22:53:47 NPCAI Lobo 0 2633 mapa:63 x:66 y:42 Mov:3 TargU:10 TargN:0
+20/01/2005 22:53:53 NPCAI Lobo 0 2633 mapa:63 x:64 y:42 Mov:4 TargU:10 TargN:0
+20/01/2005 22:57:01 NPCAI Lobo 0 2633 mapa:63 x:60 y:43 Mov:3 TargU:1 TargN:0
+20/01/2005 22:57:06 NPCAI Murcielago 0 2633 mapa:63 x:60 y:43 Mov:3 TargU:1 TargN:0
+20/01/2005 22:57:08 NPCAI Murcielago 0 2633 mapa:63 x:61 y:43 Mov:3 TargU:1 TargN:0
+20/01/2005 22:58:36 NPCAI Lobo 0 2633 mapa:63 x:62 y:43 Mov:4 TargU:1 TargN:0
+20/01/2005 23:48:15 HandleData. CadOri:AT~12487 Nom:KiRiKUI:14 N: 9 D: Subscript out of range
+21/01/2005 0:14:12 NPCAI Serpiente 0 0 mapa:86 x:21 y:49 Mov:3 TargU:1 TargN:0
+21/01/2005 0:14:16 NPCAI Escorpion 0 0 mapa:86 x:21 y:54 Mov:3 TargU:1 TargN:0
+21/01/2005 0:16:10 NPCAI Serpiente 0 0 mapa:86 x:22 y:20 Mov:3 TargU:1 TargN:0
+21/01/2005 0:16:22 NPCAI Murcielago 0 0 mapa:86 x:21 y:27 Mov:4 TargU:1 TargN:0
+21/01/2005 0:16:42 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 0:16:42 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+21/01/2005 0:16:42 Error en MuereNpc
+21/01/2005 0:33:57 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 0:33:57 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+21/01/2005 0:33:57 Error en MuereNpc
+21/01/2005 1:07:07 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 1:07:07 Error en TIMER_AI_Timer  mapa:0
+21/01/2005 1:07:07 Error en MuereNpc
+21/01/2005 2:24:38 HandleData. CadOri:/tom~67166 Nom:RekusUI:2 N: 9 D: Subscript out of range
+21/01/2005 2:49:04 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 2:49:04 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+21/01/2005 2:49:04 Error en MuereNpc
+21/01/2005 3:56:30 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 3:56:30 Error en TIMER_AI_Timer  mapa:0
+21/01/2005 3:56:30 Error en MuereNpc
+21/01/2005 14:05:36 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 14:05:36 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+21/01/2005 14:05:36 Error en MuereNpc
+21/01/2005 17:18:41 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 17:18:41 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+21/01/2005 17:18:41 Error en MuereNpc
+21/01/2005 18:28:42 HandleData. CadOri:/pieles~62194 Nom:DanteUI:17 N: 9 D: Subscript out of range
+21/01/2005 19:07:47 Mas de 60 iteraciones en SpawnNpc Mapa:153 Index:89
+21/01/2005 20:38:04 Mas de 60 iteraciones en SpawnNpc Mapa:81 Index:538
+21/01/2005 21:30:27 NPCAI Tulkas Oscuro 0 0 mapa:38 x:34 y:61 Mov:3 TargU:26 TargN:0
+21/01/2005 21:30:27 NPCAI Tulkas Oscuro 0 0 mapa:38 x:35 y:61 Mov:3 TargU:26 TargN:0
+21/01/2005 22:06:03 HandleData. CadOri:WLC37,20,2~75627 Nom:TulkasUI:6 N: 6 D: Overflow
+21/01/2005 22:46:25 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+21/01/2005 22:46:25 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+21/01/2005 22:46:25 Error en MuereNpc
+21/01/2005 23:15:50 NPCAI Gallo salvaje 0 0 mapa:86 x:40 y:16 Mov:3 TargU:28 TargN:0
+21/01/2005 23:15:57 NPCAI Murcielago 0 0 mapa:86 x:55 y:17 Mov:3 TargU:28 TargN:0
+21/01/2005 23:16:10 NPCAI Escorpion 0 0 mapa:86 x:83 y:19 Mov:3 TargU:28 TargN:0
+21/01/2005 23:16:26 NPCAI Serpiente 0 0 mapa:86 x:80 y:34 Mov:3 TargU:9 TargN:0
+21/01/2005 23:16:39 NPCAI Gallo salvaje 0 0 mapa:86 x:79 y:46 Mov:3 TargU:28 TargN:0
+21/01/2005 23:17:00 NPCAI Serpiente 0 0 mapa:86 x:85 y:21 Mov:3 TargU:13 TargN:0
+21/01/2005 23:17:01 NPCAI Serpiente 0 0 mapa:86 x:85 y:21 Mov:3 TargU:28 TargN:0
+21/01/2005 23:17:02 NPCAI Murcielago 0 0 mapa:86 x:85 y:21 Mov:3 TargU:28 TargN:0
+22/01/2005 0:01:20 NPCAI Serpiente 0 0 mapa:86 x:31 y:22 Mov:3 TargU:13 TargN:0
+22/01/2005 0:02:15 NPCAI Murcielago 0 0 mapa:86 x:27 y:24 Mov:3 TargU:13 TargN:0
+22/01/2005 0:55:22 Mas de 60 iteraciones en SpawnNpc Mapa:82 Index:538
+22/01/2005 0:56:25 HandleData. CadOri:AT~77107 Nom:VIRUSUI:22 N: 9 D: Subscript out of range
+22/01/2005 2:07:54 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 2:07:54 Error en TIMER_AI_Timer  mapa:0
+22/01/2005 2:07:54 Error en MuereNpc
+22/01/2005 4:34:52 NPCAI Tortuga gigante 0 0 mapa:78 x:20 y:52 Mov:3 TargU:1 TargN:0
+22/01/2005 4:38:19 NPCAI Murcielago 0 0 mapa:64 x:67 y:35 Mov:4 TargU:2 TargN:0
+22/01/2005 4:38:21 NPCAI Gallo salvaje 0 0 mapa:64 x:67 y:35 Mov:3 TargU:2 TargN:0
+22/01/2005 4:38:32 NPCAI Murcielago 0 0 mapa:64 x:72 y:22 Mov:3 TargU:2 TargN:0
+22/01/2005 4:38:32 NPCAI Gallo salvaje 0 0 mapa:64 x:73 y:21 Mov:4 TargU:2 TargN:0
+22/01/2005 4:38:36 NPCAI Gallo salvaje 0 0 mapa:64 x:72 y:22 Mov:3 TargU:2 TargN:0
+22/01/2005 4:38:37 NPCAI Murcielago 0 0 mapa:64 x:73 y:21 Mov:3 TargU:2 TargN:0
+22/01/2005 4:44:04 NPCAI Tortuga gigante 0 0 mapa:78 x:75 y:68 Mov:4 TargU:1 TargN:0
+22/01/2005 4:44:04 NPCAI Tortuga gigante 0 0 mapa:78 x:76 y:67 Mov:3 TargU:1 TargN:0
+22/01/2005 4:53:07 NPCAI Tortuga gigante 0 0 mapa:78 x:42 y:13 Mov:3 TargU:7 TargN:0
+22/01/2005 4:54:04 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 4:54:04 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 4:54:04 Error en MuereNpc
+22/01/2005 4:57:02 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 4:57:02 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 4:57:02 Error en MuereNpc
+22/01/2005 5:01:48 NPCAI Gallo salvaje 0 0 mapa:146 x:11 y:16 Mov:3 TargU:11 TargN:0
+22/01/2005 5:01:48 NPCAI Gallo salvaje 0 0 mapa:146 x:10 y:17 Mov:3 TargU:1 TargN:0
+22/01/2005 5:01:49 NPCAI Serpiente 0 0 mapa:146 x:10 y:17 Mov:3 TargU:1 TargN:0
+22/01/2005 5:12:40 NPCAI Tortuga gigante 0 0 mapa:78 x:76 y:85 Mov:4 TargU:1 TargN:0
+22/01/2005 5:12:49 NPCAI Tortuga gigante 0 0 mapa:78 x:68 y:83 Mov:3 TargU:1 TargN:0
+22/01/2005 5:13:42 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 5:13:42 Error en TIMER_AI_Timer  mapa:0
+22/01/2005 5:13:42 Error en MuereNpc
+22/01/2005 5:26:59 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 5:26:59 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 5:26:59 Error en MuereNpc
+22/01/2005 11:16:36 HandleData. CadOri:/jugar numero~51037 Nom:IxIonUI:11 N: 13 D: Type mismatch
+22/01/2005 11:20:17 HandleData. CadOri:AT~32696 Nom:ZabuzaUI:17 N: 9 D: Subscript out of range
+22/01/2005 11:24:56 HandleData. CadOri:AT~36580 Nom:WeskerUI:1 N: 9 D: Subscript out of range
+22/01/2005 12:48:15 HandleData. CadOri:AT~97934 Nom:destroyerUI:2 N: 9 D: Subscript out of range
+22/01/2005 13:35:24 HandleData. CadOri:/jugar numero~92248 Nom:MandosUI:22 N: 13 D: Type mismatch
+22/01/2005 14:29:02 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 14:29:02 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 14:29:02 Error en MuereNpc
+22/01/2005 15:43:58 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 15:43:58 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 15:43:58 Error en MuereNpc
+22/01/2005 16:20:53 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 16:20:53 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 16:20:53 Error en MuereNpc
+22/01/2005 17:04:41 HandleData. CadOri:AT~81209 Nom:mikauUI:9 N: 9 D: Subscript out of range
+22/01/2005 17:45:23 HandleData. CadOri:AT~37363 Nom:HarzUI:43 N: 9 D: Subscript out of range
+22/01/2005 17:50:08 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 17:50:08 Error en TIMER_AI_Timer  mapa:0
+22/01/2005 17:50:08 Error en MuereNpc
+22/01/2005 19:35:13 HandleData. CadOri:AT~30150 Nom:renUI:18 N: 9 D: Subscript out of range
+22/01/2005 21:26:37 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 21:26:37 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 21:26:37 Error en MuereNpc
+22/01/2005 21:32:58 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+22/01/2005 21:32:58 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+22/01/2005 21:32:58 Error en MuereNpc
+22/01/2005 21:39:19 HandleData. CadOri:AT~41341 Nom:erethorUI:6 N: 9 D: Subscript out of range
+22/01/2005 23:53:01 HandleData. CadOri:AT~59291 Nom:DestroyerUI:14 N: 9 D: Subscript out of range
+23/01/2005 0:14:37 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+23/01/2005 0:14:37 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+23/01/2005 0:14:37 Error en MuereNpc
+23/01/2005 12:21:47 NPCAI Gallo salvaje 0 0 mapa:86 x:19 y:51 Mov:3 TargU:16 TargN:0
+23/01/2005 12:21:47 NPCAI Hormiga Gigante 0 0 mapa:86 x:19 y:51 Mov:3 TargU:16 TargN:0
+23/01/2005 12:21:56 NPCAI Murcielago 0 0 mapa:86 x:21 y:48 Mov:3 TargU:8 TargN:0
+23/01/2005 12:22:02 NPCAI Murcielago 0 0 mapa:86 x:22 y:34 Mov:4 TargU:8 TargN:0
+23/01/2005 13:16:55 HandleData. CadOri:$~23207 Nom:MandosUI:13 N: 9 D: Subscript out of range
+23/01/2005 15:49:24 HandleData. CadOri:/girar~84252 Nom:IrithUI:15 N: 6 D: Overflow
+23/01/2005 16:43:28 HandleData. CadOri:/girar~14972 Nom:OrinUI:8 N: 6 D: Overflow
+23/01/2005 17:11:46 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+23/01/2005 17:11:46 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+23/01/2005 17:11:46 Error en MuereNpc
+23/01/2005 17:12:08 HandleData. CadOri:/girar~75922 Nom:OrinUI:11 N: 6 D: Overflow
+23/01/2005 17:28:27 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+23/01/2005 17:28:27 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+23/01/2005 17:28:27 Error en MuereNpc
+23/01/2005 17:32:08 HandleData. CadOri:AT~71465 Nom:MistickUI:1 N: 9 D: Subscript out of range
+23/01/2005 18:58:32 HandleData. CadOri:/tom~50528 Nom:RedfenixUI:23 N: 9 D: Subscript out of range
+23/01/2005 19:24:23 HandleData. CadOri:AT~61141 Nom:ErethorUI:25 N: 9 D: Subscript out of range
+23/01/2005 20:09:05 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+23/01/2005 20:09:05 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+23/01/2005 20:09:05 Error en MuereNpc
+23/01/2005 20:40:26 NPCAI Tulkas Oscuro 0 0 mapa:103 x:41 y:14 Mov:3 TargU:0 TargN:0
+23/01/2005 21:13:17 HandleData. CadOri:AT~86481 Nom:sekoUI:12 N: 9 D: Subscript out of range
+23/01/2005 21:31:16 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+23/01/2005 21:31:16 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+23/01/2005 21:31:16 Error en MuereNpc
+23/01/2005 23:02:11 NPCAI Gallo salvaje 0 0 mapa:86 x:17 y:56 Mov:3 TargU:9 TargN:0
+23/01/2005 23:03:02 NPCAI Serpiente 0 0 mapa:86 x:18 y:58 Mov:3 TargU:20 TargN:0
+23/01/2005 23:03:03 NPCAI Hormiga Gigante 0 0 mapa:86 x:18 y:58 Mov:3 TargU:20 TargN:0
+24/01/2005 7:33:23 HandleData. CadOri:/jugar numero~69552 Nom:hyarmendilUI:3 N: 13 D: Type mismatch
+24/01/2005 16:40:16 Mas de 60 iteraciones en SpawnNpc Mapa:81 Index:538
+24/01/2005 19:20:56 NPCAI Esqueleto 0 0 mapa:37 x:12 y:59 Mov:3 TargU:16 TargN:0
+24/01/2005 19:21:48 NPCAI Zombie 0 0 mapa:37 x:38 y:82 Mov:3 TargU:12 TargN:0
+24/01/2005 19:21:56 NPCAI Serpiente 0 0 mapa:37 x:36 y:82 Mov:3 TargU:12 TargN:0
+24/01/2005 19:22:06 NPCAI Esqueleto 0 0 mapa:37 x:46 y:92 Mov:3 TargU:23 TargN:0
+24/01/2005 21:35:43 NPCAI Tortuga gigante 0 0 mapa:78 x:10 y:44 Mov:9 TargU:12 TargN:4239
+24/01/2005 21:41:36 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+24/01/2005 21:41:36 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+24/01/2005 21:41:36 Error en MuereNpc
+24/01/2005 22:21:12 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+24/01/2005 22:21:12 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+24/01/2005 22:21:12 Error en MuereNpc
+24/01/2005 23:18:33 NPCAI Tortuga gigante 0 0 mapa:78 x:14 y:29 Mov:3 TargU:3 TargN:0
+24/01/2005 23:18:37 NPCAI Tortuga gigante 0 0 mapa:78 x:16 y:30 Mov:3 TargU:12 TargN:0
+24/01/2005 23:18:53 NPCAI Tortuga gigante 0 0 mapa:78 x:17 y:11 Mov:3 TargU:3 TargN:0
+24/01/2005 23:22:00 NPCAI Tortuga gigante 0 0 mapa:78 x:57 y:22 Mov:3 TargU:3 TargN:0
+25/01/2005 0:26:39 NPCAI Tortuga gigante 0 0 mapa:78 x:34 y:12 Mov:3 TargU:8 TargN:0
+25/01/2005 0:27:32 NPCAI Tulkas Oscuro 0 0 mapa:103 x:32 y:14 Mov:3 TargU:29 TargN:0
+25/01/2005 0:28:32 NPCAI Tortuga gigante 0 0 mapa:45 x:76 y:33 Mov:3 TargU:8 TargN:0
+25/01/2005 0:34:12 NPCAI Tulkas Oscuro 0 0 mapa:103 x:49 y:31 Mov:3 TargU:0 TargN:0
+25/01/2005 0:34:30 NPCAI Tulkas Oscuro 0 0 mapa:103 x:29 y:35 Mov:3 TargU:0 TargN:0
+25/01/2005 0:39:01 NPCAI Tortuga gigante 0 0 mapa:78 x:54 y:65 Mov:3 TargU:8 TargN:0
+25/01/2005 0:39:04 NPCAI Tortuga gigante 0 0 mapa:78 x:54 y:63 Mov:3 TargU:16 TargN:0
+25/01/2005 0:39:07 NPCAI Tulkas Oscuro 0 0 mapa:103 x:46 y:11 Mov:3 TargU:0 TargN:0
+25/01/2005 2:00:14 NPCAI Lobo 0 0 mapa:86 x:48 y:90 Mov:4 TargU:9 TargN:0
+25/01/2005 2:00:28 NPCAI Gallo salvaje 0 0 mapa:86 x:25 y:83 Mov:3 TargU:9 TargN:0
+25/01/2005 2:01:05 NPCAI Serpiente 0 0 mapa:86 x:25 y:17 Mov:3 TargU:1 TargN:0
+25/01/2005 2:36:41 NPCAI Serpiente 0 0 mapa:146 x:11 y:51 Mov:3 TargU:14 TargN:0
+25/01/2005 13:18:43 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 13:18:43 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+25/01/2005 13:18:43 Error en MuereNpc
+25/01/2005 15:50:24 NPCAI Tortuga gigante 0 0 mapa:78 x:40 y:67 Mov:3 TargU:13 TargN:0
+25/01/2005 15:51:02 NPCAI Tortuga gigante 0 0 mapa:78 x:10 y:79 Mov:3 TargU:12 TargN:0
+25/01/2005 16:01:42 NPCAI Tortuga gigante 0 0 mapa:78 x:86 y:71 Mov:3 TargU:11 TargN:0
+25/01/2005 16:08:06 NPCAI Esqueleto 0 0 mapa:140 x:10 y:23 Mov:3 TargU:6 TargN:0
+25/01/2005 16:08:44 NPCAI Serpiente 0 0 mapa:37 x:24 y:10 Mov:3 TargU:18 TargN:0
+25/01/2005 16:12:56 NPCAI Tortuga gigante 0 0 mapa:26 x:44 y:31 Mov:3 TargU:6 TargN:0
+25/01/2005 16:20:32 NPCAI Gallo salvaje 0 0 mapa:140 x:12 y:12 Mov:3 TargU:21 TargN:0
+25/01/2005 18:49:50 Mas de 60 iteraciones en SpawnNpc Mapa:69 Index:538
+25/01/2005 18:52:04 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 18:52:04 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+25/01/2005 18:52:04 Error en MuereNpc
+25/01/2005 19:20:53 HandleData. CadOri:AT~85444 Nom:rapsodiaUI:3 N: 9 D: Subscript out of range
+25/01/2005 19:21:28 HandleData. CadOri:AT~48111 Nom:rapsodiaUI:3 N: 9 D: Subscript out of range
+25/01/2005 19:21:54 HandleData. CadOri:AT~49447 Nom:rapsodiaUI:3 N: 9 D: Subscript out of range
+25/01/2005 19:24:00 HandleData. CadOri:AT~58660 Nom:rapsodiaUI:18 N: 9 D: Subscript out of range
+25/01/2005 19:24:42 HandleData. CadOri:AT~69069 Nom:rapsodiaUI:15 N: 9 D: Subscript out of range
+25/01/2005 19:42:43 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 19:42:43 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+25/01/2005 19:42:43 Error en MuereNpc
+25/01/2005 20:47:12 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 20:47:12 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+25/01/2005 20:47:12 Error en MuereNpc
+25/01/2005 21:04:18 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 21:04:18 Error en TIMER_AI_Timer  mapa:0
+25/01/2005 21:04:18 Error en MuereNpc
+25/01/2005 21:09:35 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 21:09:35 Error en TIMER_AI_Timer  mapa:0
+25/01/2005 21:09:35 Error en MuereNpc
+25/01/2005 21:46:37 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+25/01/2005 21:46:37 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+25/01/2005 21:46:37 Error en MuereNpc
+26/01/2005 2:04:30 NPCAI Serpiente 0 2631 mapa:63 x:67 y:43 Mov:3 TargU:1 TargN:0
+26/01/2005 6:18:03 NPCAI Tortuga gigante 0 0 mapa:45 x:71 y:79 Mov:3 TargU:2 TargN:0
+26/01/2005 12:09:03 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+26/01/2005 12:09:03 Error en TIMER_AI_Timer  mapa:0
+26/01/2005 12:09:03 Error en MuereNpc
+26/01/2005 13:14:58 HandleData. CadOri:AT~18976 Nom:warlokUI:8 N: 9 D: Subscript out of range
+26/01/2005 13:19:57 HandleData. CadOri:AT~52103 Nom:DestroyerUI:3 N: 9 D: Subscript out of range
+26/01/2005 13:19:57 HandleData. CadOri:AT~52103 Nom:DestroyerUI:3 N: 9 D: Subscript out of range
+26/01/2005 13:25:44 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+26/01/2005 13:25:44 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+26/01/2005 13:25:44 Error en MuereNpc
+26/01/2005 14:38:39 NPCAI Lobo 0 0 mapa:86 x:19 y:58 Mov:4 TargU:12 TargN:0
+26/01/2005 14:39:02 NPCAI Murcielago 0 0 mapa:86 x:28 y:24 Mov:3 TargU:12 TargN:0
+26/01/2005 14:39:26 NPCAI Murcielago 0 0 mapa:86 x:62 y:25 Mov:4 TargU:12 TargN:0
+26/01/2005 14:39:31 NPCAI Gallo salvaje 0 0 mapa:86 x:67 y:25 Mov:3 TargU:12 TargN:0
+26/01/2005 14:39:39 NPCAI Murcielago 0 0 mapa:86 x:73 y:25 Mov:3 TargU:12 TargN:0
+26/01/2005 14:39:44 NPCAI Serpiente 0 0 mapa:86 x:65 y:18 Mov:3 TargU:27 TargN:0
+26/01/2005 14:39:46 NPCAI Murcielago 0 0 mapa:86 x:65 y:21 Mov:3 TargU:27 TargN:0
+26/01/2005 14:39:52 NPCAI Murcielago 0 0 mapa:86 x:61 y:24 Mov:3 TargU:27 TargN:0
+26/01/2005 14:40:29 NPCAI Lobo 0 0 mapa:86 x:51 y:36 Mov:3 TargU:12 TargN:0
+26/01/2005 14:40:33 NPCAI Serpiente 0 0 mapa:86 x:45 y:33 Mov:4 TargU:12 TargN:0
+26/01/2005 15:49:18 NPCAI Tortuga gigante 0 0 mapa:78 x:24 y:87 Mov:4 TargU:12 TargN:0
+26/01/2005 17:47:55 HandleData. CadOri:AT~69252 Nom:kilofitoUI:13 N: 9 D: Subscript out of range
+26/01/2005 17:48:10 HandleData. CadOri:AT~75135 Nom:kilofitoUI:9 N: 9 D: Subscript out of range
+26/01/2005 18:02:10 HandleData. CadOri:AT~4727 Nom:NeOUI:22 N: 9 D: Subscript out of range
+26/01/2005 18:02:30 HandleData. CadOri:AT~67291 Nom:NeOUI:22 N: 9 D: Subscript out of range
+26/01/2005 18:36:03 NPCAI Murcielago 0 0 mapa:86 x:33 y:86 Mov:4 TargU:27 TargN:0
+26/01/2005 18:37:49 NPCAI Serpiente 0 0 mapa:86 x:20 y:48 Mov:3 TargU:27 TargN:0
+26/01/2005 18:37:55 NPCAI Rata Gigante 0 0 mapa:86 x:18 y:50 Mov:4 TargU:27 TargN:0
+26/01/2005 18:38:07 NPCAI Murcielago 0 0 mapa:86 x:21 y:35 Mov:3 TargU:27 TargN:0
+26/01/2005 18:38:12 NPCAI Gallo salvaje 0 0 mapa:86 x:21 y:36 Mov:4 TargU:21 TargN:0
+26/01/2005 18:38:30 NPCAI Escorpion 0 0 mapa:86 x:21 y:55 Mov:4 TargU:21 TargN:0
+26/01/2005 18:40:08 NPCAI Murcielago 0 0 mapa:86 x:20 y:19 Mov:3 TargU:27 TargN:0
+26/01/2005 18:40:15 NPCAI Murcielago 0 0 mapa:86 x:30 y:18 Mov:3 TargU:21 TargN:0
+26/01/2005 18:40:26 NPCAI Gallo salvaje 0 0 mapa:86 x:33 y:19 Mov:4 TargU:10 TargN:0
+26/01/2005 18:40:28 NPCAI Serpiente 0 0 mapa:86 x:33 y:19 Mov:4 TargU:10 TargN:0
+26/01/2005 18:47:22 NPCAI Murcielago 0 0 mapa:86 x:72 y:16 Mov:3 TargU:27 TargN:0
+26/01/2005 18:47:36 NPCAI Escorpion 0 0 mapa:86 x:73 y:18 Mov:4 TargU:27 TargN:0
+26/01/2005 18:47:39 NPCAI Murcielago 0 0 mapa:86 x:67 y:24 Mov:3 TargU:27 TargN:0
+26/01/2005 18:48:21 NPCAI Lobo 0 0 mapa:86 x:20 y:85 Mov:3 TargU:27 TargN:0
+26/01/2005 18:48:29 NPCAI Murcielago 0 0 mapa:86 x:56 y:84 Mov:3 TargU:27 TargN:0
+26/01/2005 18:48:43 NPCAI Serpiente 0 0 mapa:86 x:77 y:86 Mov:3 TargU:27 TargN:0
+26/01/2005 18:52:02 HandleData. CadOri:/jugar numero~58083 Nom:muradinUI:23 N: 13 D: Type mismatch
+26/01/2005 18:53:54 NPCAI Murcielago 0 0 mapa:86 x:73 y:87 Mov:3 TargU:27 TargN:0
+26/01/2005 18:55:39 HandleData. CadOri:AT~52779 Nom:HarzUI:6 N: 9 D: Subscript out of range
+26/01/2005 19:25:49 NPCAI Gallo salvaje 0 0 mapa:86 x:50 y:86 Mov:3 TargU:27 TargN:0
+26/01/2005 19:33:39 NPCAI Lobo 0 0 mapa:86 x:18 y:55 Mov:4 TargU:23 TargN:0
+26/01/2005 19:39:22 NPCAI Lobo 0 2631 mapa:63 x:62 y:44 Mov:4 TargU:27 TargN:0
+26/01/2005 19:40:12 NPCAI Lobo 0 2631 mapa:63 x:62 y:44 Mov:3 TargU:27 TargN:0
+26/01/2005 19:43:06 NPCAI Lobo 0 2631 mapa:63 x:69 y:44 Mov:3 TargU:22 TargN:0
+26/01/2005 19:53:16 HandleData. CadOri:/tom~67874 Nom:RekusUI:21 N: 9 D: Subscript out of range
+26/01/2005 20:25:15 HandleData. CadOri:AT~99887 Nom:WoferUI:15 N: 9 D: Subscript out of range
+27/01/2005 0:42:54 HandleData. CadOri:AT~82241 Nom:HeroeUI:13 N: 9 D: Subscript out of range
+27/01/2005 0:43:07 HandleData. CadOri:AT~23762 Nom:heroeUI:13 N: 9 D: Subscript out of range
+27/01/2005 2:07:17 HandleData. CadOri:AT~47175 Nom:rapsodiaUI:4 N: 9 D: Subscript out of range
+27/01/2005 2:47:29 HandleData. CadOri:/jugar numero~26847 Nom:AdrianaUI:2 N: 13 D: Type mismatch
+27/01/2005 16:32:43 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 16:32:43 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+27/01/2005 16:32:43 Error en MuereNpc
+27/01/2005 16:51:26 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 16:51:26 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+27/01/2005 16:51:26 Error en MuereNpc
+27/01/2005 17:56:14 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 17:56:14 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+27/01/2005 17:56:14 Error en MuereNpc
+27/01/2005 17:58:52 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 17:58:52 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+27/01/2005 17:58:52 Error en MuereNpc
+27/01/2005 18:22:13 HandleData. CadOri:AT~8155 Nom:IrithUI:3 N: 9 D: Subscript out of range
+27/01/2005 18:22:25 HandleData. CadOri:AT~48685 Nom:IrithUI:3 N: 9 D: Subscript out of range
+27/01/2005 18:22:50 HandleData. CadOri:AT~30308 Nom:IrithUI:3 N: 9 D: Subscript out of range
+27/01/2005 20:57:52 Error en EraseUserchar
+27/01/2005 20:59:32 HandleData. CadOri:/jugar numero~19460 Nom:lurtzUI:5 N: 13 D: Type mismatch
+27/01/2005 21:06:20 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 21:06:20 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+27/01/2005 21:06:20 Error en MuereNpc
+27/01/2005 21:11:27 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 21:11:27 Error en TIMER_AI_Timer  mapa:0
+27/01/2005 21:11:27 Error en MuereNpc
+27/01/2005 22:09:54 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+27/01/2005 22:09:54 Error en TIMER_AI_Timer  mapa:0
+27/01/2005 22:09:54 Error en MuereNpc
+28/01/2005 0:59:28 HandleData. CadOri:/acc 576 10~95985 Nom:MelianUI:28 N: 6 D: Overflow
+28/01/2005 1:10:47 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 1:10:47 Error en TIMER_AI_Timer  mapa:0
+28/01/2005 1:10:47 Error en MuereNpc
+28/01/2005 2:30:42 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 2:30:42 Error en TIMER_AI_Timer  mapa:0
+28/01/2005 2:30:42 Error en MuereNpc
+28/01/2005 11:31:15 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 11:31:15 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+28/01/2005 11:31:15 Error en MuereNpc
+28/01/2005 13:54:11 NPCAI Tulkas Oscuro 0 0 mapa:103 x:32 y:14 Mov:3 TargU:0 TargN:0
+28/01/2005 14:11:57 NPCAI Tulkas Oscuro 0 0 mapa:103 x:41 y:60 Mov:3 TargU:0 TargN:0
+28/01/2005 14:12:02 NPCAI Tulkas Oscuro 0 0 mapa:103 x:41 y:69 Mov:3 TargU:0 TargN:0
+28/01/2005 14:21:07 NPCAI Tulkas Oscuro 0 0 mapa:103 x:64 y:87 Mov:3 TargU:0 TargN:0
+28/01/2005 15:17:11 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 15:17:11 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+28/01/2005 15:17:11 Error en MuereNpc
+28/01/2005 15:20:04 NPCAI Tulkas Oscuro 0 0 mapa:103 x:41 y:93 Mov:3 TargU:0 TargN:0
+28/01/2005 15:21:41 NPCAI Tulkas Oscuro 0 0 mapa:103 x:49 y:56 Mov:3 TargU:0 TargN:0
+28/01/2005 15:21:59 NPCAI Tulkas Oscuro 0 0 mapa:103 x:49 y:31 Mov:3 TargU:0 TargN:0
+28/01/2005 16:17:36 NPCAI Hormiga 0 0 mapa:35 x:78 y:89 Mov:3 TargU:24 TargN:0
+28/01/2005 16:18:19 NPCAI Gallo salvaje 0 0 mapa:35 x:83 y:93 Mov:3 TargU:10 TargN:0
+28/01/2005 16:18:41 NPCAI Hormiga 0 0 mapa:35 x:81 y:88 Mov:3 TargU:1 TargN:0
+28/01/2005 16:18:43 NPCAI Duende 0 0 mapa:35 x:81 y:88 Mov:4 TargU:16 TargN:0
+28/01/2005 16:18:47 NPCAI Gallo salvaje 0 0 mapa:35 x:82 y:87 Mov:3 TargU:21 TargN:0
+28/01/2005 16:21:00 NPCAI Pato 0 0 mapa:35 x:79 y:94 Mov:4 TargU:24 TargN:0
+28/01/2005 16:22:02 NPCAI Cuervo 0 0 mapa:35 x:78 y:83 Mov:4 TargU:17 TargN:0
+28/01/2005 16:23:07 NPCAI Serpiente 0 0 mapa:35 x:80 y:83 Mov:3 TargU:24 TargN:0
+28/01/2005 16:24:25 NPCAI Hormiga 0 0 mapa:35 x:86 y:70 Mov:4 TargU:24 TargN:0
+28/01/2005 16:25:51 NPCAI Escorpion 0 0 mapa:35 x:80 y:67 Mov:3 TargU:24 TargN:0
+28/01/2005 16:27:08 NPCAI Escorpion 0 0 mapa:35 x:83 y:62 Mov:3 TargU:24 TargN:0
+28/01/2005 16:27:08 NPCAI Escorpion 0 0 mapa:35 x:83 y:62 Mov:3 TargU:17 TargN:0
+28/01/2005 16:28:25 NPCAI Escorpion 0 0 mapa:35 x:79 y:66 Mov:3 TargU:16 TargN:3035
+28/01/2005 16:30:18 NPCAI Serpiente 0 0 mapa:35 x:73 y:60 Mov:4 TargU:21 TargN:0
+28/01/2005 16:30:18 NPCAI Serpiente 0 0 mapa:35 x:73 y:60 Mov:3 TargU:19 TargN:0
+28/01/2005 16:30:19 NPCAI Cuervo 0 0 mapa:35 x:73 y:60 Mov:3 TargU:24 TargN:0
+28/01/2005 17:00:24 NPCAI Tortuga gigante 0 0 mapa:150 x:44 y:23 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:14 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:29 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:14 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:29 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:15 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:29 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:20 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:29 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:21 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:29 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:21 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:29 Mov:4 TargU:32 TargN:0
+28/01/2005 17:04:23 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:27 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:24 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:27 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:24 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:27 Mov:3 TargU:32 TargN:0
+28/01/2005 17:04:27 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:27 Mov:3 TargU:32 TargN:0
+28/01/2005 17:07:12 HandleData. CadOri:AT~16652 Nom:BrandigamoUI:23 N: 9 D: Subscript out of range
+28/01/2005 17:07:25 HandleData. CadOri:AT~35934 Nom:BrandigamoUI:16 N: 9 D: Subscript out of range
+28/01/2005 17:22:32 NPCAI Gallo salvaje 0 0 mapa:106 x:47 y:34 Mov:3 TargU:32 TargN:0
+28/01/2005 17:22:33 NPCAI Gallo salvaje 0 0 mapa:106 x:47 y:33 Mov:3 TargU:32 TargN:0
+28/01/2005 17:22:35 NPCAI Gallo salvaje 0 0 mapa:106 x:47 y:35 Mov:3 TargU:22 TargN:0
+28/01/2005 17:22:36 NPCAI Gallo salvaje 0 0 mapa:106 x:46 y:34 Mov:4 TargU:32 TargN:0
+28/01/2005 17:22:43 NPCAI Gallo salvaje 0 0 mapa:106 x:46 y:34 Mov:3 TargU:32 TargN:0
+28/01/2005 17:22:50 NPCAI Gallo salvaje 0 0 mapa:106 x:45 y:34 Mov:3 TargU:32 TargN:0
+28/01/2005 17:22:55 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:33 Mov:3 TargU:32 TargN:0
+28/01/2005 17:22:56 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:33 Mov:3 TargU:22 TargN:0
+28/01/2005 17:23:00 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:33 Mov:4 TargU:32 TargN:0
+28/01/2005 17:23:01 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:33 Mov:3 TargU:22 TargN:0
+28/01/2005 17:23:04 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:33 Mov:4 TargU:32 TargN:0
+28/01/2005 17:23:06 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:32 Mov:3 TargU:22 TargN:0
+28/01/2005 17:23:08 NPCAI Gallo salvaje 0 0 mapa:106 x:43 y:33 Mov:3 TargU:32 TargN:0
+28/01/2005 17:23:10 NPCAI Gallo salvaje 0 0 mapa:106 x:44 y:33 Mov:3 TargU:32 TargN:0
+28/01/2005 17:58:06 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 17:58:06 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+28/01/2005 17:58:06 Error en MuereNpc
+28/01/2005 18:10:27 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 18:10:27 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+28/01/2005 18:10:27 Error en MuereNpc
+28/01/2005 18:12:59 NPCAI Serpiente 0 0 mapa:29 x:10 y:49 Mov:3 TargU:2 TargN:0
+28/01/2005 18:20:31 NPCAI Lobo 0 0 mapa:29 x:52 y:28 Mov:3 TargU:24 TargN:0
+28/01/2005 18:21:21 NPCAI Tortuga gigante 0 0 mapa:29 x:54 y:33 Mov:3 TargU:16 TargN:0
+28/01/2005 18:25:15 NPCAI Murcielago 0 0 mapa:29 x:64 y:56 Mov:3 TargU:16 TargN:0
+28/01/2005 18:25:56 NPCAI Escorpion 0 0 mapa:35 x:21 y:7 Mov:3 TargU:16 TargN:0
+28/01/2005 18:27:48 NPCAI Murcielago 0 0 mapa:29 x:20 y:77 Mov:3 TargU:24 TargN:0
+28/01/2005 18:29:24 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+28/01/2005 18:29:24 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+28/01/2005 18:29:24 Error en MuereNpc
+28/01/2005 18:34:47 NPCAI Serpiente 0 0 mapa:29 x:21 y:89 Mov:3 TargU:24 TargN:0
+28/01/2005 18:43:13 NPCAI Serpiente 0 0 mapa:29 x:12 y:56 Mov:3 TargU:24 TargN:0
+28/01/2005 19:04:06 HandleData. CadOri:AT~76297 Nom:RuKUI:29 N: 9 D: Subscript out of range
+28/01/2005 19:08:49 HandleData. CadOri:AT~24523 Nom:DascebUI:14 N: 9 D: Subscript out of range
+28/01/2005 21:48:11 HandleData. CadOri:AT~28365 Nom:KiRiKUI:12 N: 9 D: Subscript out of range
+28/01/2005 21:48:26 HandleData. CadOri:AT~15896 Nom:KirikUI:6 N: 9 D: Subscript out of range
+28/01/2005 21:51:16 HandleData. CadOri:/dt~77006 Nom:VardaUI:23 N: 9 D: Subscript out of range
+29/01/2005 4:06:29 NPCAI Tulkas Oscuro 0 0 mapa:103 x:13 y:7 Mov:3 TargU:2 TargN:0
+29/01/2005 5:06:33 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+29/01/2005 5:06:33 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+29/01/2005 5:06:33 Error en MuereNpc
+29/01/2005 15:01:48 HandleData. CadOri:AT~37076 Nom:VirusUI:6 N: 9 D: Subscript out of range
+29/01/2005 15:02:01 HandleData. CadOri:AT~31724 Nom:VirusUI:6 N: 9 D: Subscript out of range
+29/01/2005 15:02:42 HandleData. CadOri:AT~95134 Nom:VirusUI:24 N: 9 D: Subscript out of range
+29/01/2005 15:03:35 HandleData. CadOri:AT~66524 Nom:VirusUI:1 N: 9 D: Subscript out of range
+29/01/2005 15:03:35 HandleData. CadOri:AT~66524 Nom:VirusUI:1 N: 9 D: Subscript out of range
+29/01/2005 15:04:13 HandleData. CadOri:AT~74055 Nom:VirusUI:2 N: 9 D: Subscript out of range
+29/01/2005 16:16:55 NPCAI Gallo salvaje 0 0 mapa:64 x:72 y:34 Mov:3 TargU:6 TargN:0
+29/01/2005 16:17:01 NPCAI Gallo salvaje 0 0 mapa:64 x:73 y:32 Mov:3 TargU:6 TargN:0
+29/01/2005 16:17:05 NPCAI Murcielago 0 0 mapa:64 x:72 y:31 Mov:3 TargU:6 TargN:0
+29/01/2005 16:17:06 NPCAI Gallo salvaje 0 0 mapa:64 x:72 y:31 Mov:4 TargU:5 TargN:0
+29/01/2005 16:17:23 NPCAI Murcielago 0 0 mapa:64 x:66 y:32 Mov:3 TargU:17 TargN:0
+29/01/2005 16:17:47 NPCAI Murcielago 0 0 mapa:64 x:73 y:46 Mov:4 TargU:17 TargN:0
+29/01/2005 16:19:22 NPCAI Gallo salvaje 0 0 mapa:6 x:12 y:62 Mov:3 TargU:17 TargN:0
+29/01/2005 16:21:07 NPCAI Tortuga gigante 0 0 mapa:78 x:22 y:17 Mov:4 TargU:4 TargN:0
+29/01/2005 16:21:12 NPCAI Gallo salvaje 0 0 mapa:64 x:61 y:57 Mov:4 TargU:17 TargN:0
+29/01/2005 16:21:42 NPCAI Murcielago 0 0 mapa:64 x:69 y:89 Mov:3 TargU:17 TargN:0
+29/01/2005 16:21:44 HandleData. CadOri:AT~15179 Nom:NeOUI:4 N: 9 D: Subscript out of range
+29/01/2005 16:21:50 NPCAI Murcielago 0 0 mapa:64 x:74 y:88 Mov:4 TargU:17 TargN:0
+29/01/2005 16:37:26 NPCAI Tortuga gigante 0 0 mapa:78 x:60 y:30 Mov:4 TargU:2 TargN:0
+29/01/2005 16:38:53 Mas de 60 iteraciones en SpawnNpc Mapa:152 Index:538
+29/01/2005 17:02:03 NPCAI Gallo salvaje 0 0 mapa:146 x:32 y:13 Mov:4 TargU:2 TargN:0
+29/01/2005 17:02:05 NPCAI Serpiente 0 0 mapa:146 x:33 y:15 Mov:4 TargU:2 TargN:0
+29/01/2005 17:29:52 NPCAI Murcielago 0 0 mapa:64 x:73 y:19 Mov:3 TargU:16 TargN:0
+29/01/2005 17:31:26 NPCAI Gallo salvaje 0 0 mapa:64 x:39 y:47 Mov:3 TargU:16 TargN:0
+29/01/2005 17:31:27 NPCAI Gallo salvaje 0 0 mapa:64 x:39 y:47 Mov:3 TargU:16 TargN:0
+29/01/2005 17:32:52 NPCAI Gallo salvaje 0 0 mapa:64 x:68 y:25 Mov:4 TargU:16 TargN:0
+29/01/2005 17:43:02 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+29/01/2005 17:43:02 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+29/01/2005 17:43:02 Error en MuereNpc
+29/01/2005 17:57:25 HandleData. CadOri:AT~44814 Nom:BrandigamoUI:4 N: 9 D: Subscript out of range
+29/01/2005 19:58:28 HandleData. CadOri:/tom~2226 Nom:DraDeUI:7 N: 9 D: Subscript out of range
+29/01/2005 20:08:01 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+29/01/2005 20:08:01 Error en TIMER_AI_Timer  mapa:0
+29/01/2005 20:08:01 Error en MuereNpc
+29/01/2005 20:59:18 HandleData. CadOri:AT~78557 Nom:warlokUI:26 N: 9 D: Subscript out of range
+29/01/2005 22:11:31 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+29/01/2005 22:11:31 Error en TIMER_AI_Timer  mapa:0
+29/01/2005 22:11:31 Error en MuereNpc
+29/01/2005 23:11:04 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+29/01/2005 23:11:04 Error en TIMER_AI_Timer  mapa:0
+29/01/2005 23:11:04 Error en MuereNpc
+29/01/2005 23:25:55 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+29/01/2005 23:25:55 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+29/01/2005 23:25:55 Error en MuereNpc
+30/01/2005 2:08:00 HandleData. CadOri:/jugar numero~53863 Nom:GamelinUI:12 N: 13 D: Type mismatch
+30/01/2005 2:52:01 HandleData. CadOri:AT~53754 Nom:MithrandirUI:3 N: 9 D: Subscript out of range
+30/01/2005 4:53:26 HandleData. CadOri:/acc 538 10~42804 Nom:MelianUI:16 N: 6 D: Overflow
+30/01/2005 12:08:18 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+30/01/2005 12:08:18 Error en TIMER_AI_Timer  mapa:0
+30/01/2005 12:08:18 Error en MuereNpc
+30/01/2005 12:54:01 NPCAI Serpiente 0 0 mapa:27 x:73 y:82 Mov:3 TargU:19 TargN:0
+30/01/2005 12:54:34 NPCAI Serpiente 0 0 mapa:27 x:65 y:15 Mov:3 TargU:19 TargN:0
+30/01/2005 12:54:54 NPCAI Hormiga 0 0 mapa:27 x:34 y:27 Mov:3 TargU:19 TargN:0
+30/01/2005 12:55:13 NPCAI Serpiente 0 0 mapa:27 x:12 y:40 Mov:3 TargU:19 TargN:0
+30/01/2005 12:55:20 NPCAI Gallo salvaje 0 0 mapa:27 x:21 y:49 Mov:4 TargU:5 TargN:0
+30/01/2005 12:55:29 NPCAI Serpiente 0 0 mapa:27 x:40 y:50 Mov:3 TargU:19 TargN:0
+30/01/2005 12:55:31 NPCAI Gallo salvaje 0 0 mapa:27 x:40 y:50 Mov:3 TargU:19 TargN:0
+30/01/2005 12:55:33 NPCAI Serpiente 0 0 mapa:27 x:40 y:50 Mov:4 TargU:19 TargN:0
+30/01/2005 12:55:37 NPCAI Gallo salvaje 0 0 mapa:27 x:44 y:50 Mov:4 TargU:19 TargN:0
+30/01/2005 12:55:38 NPCAI Serpiente 0 0 mapa:27 x:44 y:50 Mov:3 TargU:19 TargN:0
+30/01/2005 12:56:01 NPCAI Gallo salvaje 0 0 mapa:27 x:27 y:67 Mov:3 TargU:19 TargN:0
+30/01/2005 12:56:29 NPCAI Hormiga 0 0 mapa:27 x:72 y:80 Mov:4 TargU:19 TargN:0
+30/01/2005 12:57:40 NPCAI Gallo salvaje 0 0 mapa:27 x:42 y:17 Mov:3 TargU:19 TargN:0
+30/01/2005 12:58:59 NPCAI Serpiente 0 0 mapa:27 x:81 y:34 Mov:3 TargU:19 TargN:0
+30/01/2005 12:59:21 NPCAI Serpiente 0 0 mapa:27 x:58 y:28 Mov:4 TargU:19 TargN:0
+30/01/2005 13:00:26 NPCAI Gallo salvaje 0 0 mapa:27 x:75 y:93 Mov:3 TargU:19 TargN:0
+30/01/2005 13:01:03 NPCAI Hormiga 0 0 mapa:27 x:83 y:62 Mov:4 TargU:19 TargN:0
+30/01/2005 13:01:34 NPCAI Hormiga 0 0 mapa:27 x:40 y:45 Mov:4 TargU:19 TargN:0
+30/01/2005 13:01:40 NPCAI Gallo salvaje 0 0 mapa:27 x:38 y:42 Mov:3 TargU:19 TargN:0
+30/01/2005 13:01:54 NPCAI Gallo salvaje 0 0 mapa:27 x:65 y:33 Mov:3 TargU:19 TargN:0
+30/01/2005 13:02:23 NPCAI Serpiente 0 0 mapa:27 x:30 y:10 Mov:4 TargU:19 TargN:0
+30/01/2005 13:02:33 NPCAI Serpiente 0 0 mapa:27 x:20 y:10 Mov:4 TargU:19 TargN:0
+30/01/2005 13:03:18 NPCAI Hormiga 0 0 mapa:27 x:25 y:21 Mov:4 TargU:19 TargN:0
+30/01/2005 13:03:41 NPCAI Serpiente 0 0 mapa:27 x:14 y:10 Mov:4 TargU:19 TargN:0
+30/01/2005 13:03:46 NPCAI Gallo salvaje 0 0 mapa:27 x:12 y:10 Mov:4 TargU:19 TargN:0
+30/01/2005 13:03:59 NPCAI Serpiente 0 0 mapa:27 x:14 y:32 Mov:3 TargU:19 TargN:0
+30/01/2005 19:28:43 HandleData. CadOri:TI777,10000000000000000000000~73971 Nom:KaRaNdRaSUI:13 N: 6 D: Overflow
+30/01/2005 19:49:50 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+30/01/2005 19:49:50 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+30/01/2005 19:49:50 Error en MuereNpc
+30/01/2005 20:00:12 HandleData. CadOri:AT~55313 Nom:DiaNUI:22 N: 9 D: Subscript out of range
+30/01/2005 20:00:50 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+30/01/2005 20:00:50 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+30/01/2005 20:00:50 Error en MuereNpc
+30/01/2005 20:01:32 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+30/01/2005 20:01:32 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+30/01/2005 20:01:32 Error en MuereNpc
+30/01/2005 20:05:27 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+30/01/2005 20:05:27 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+30/01/2005 20:05:27 Error en MuereNpc
+30/01/2005 20:18:52 HandleData. CadOri:AT~99941 Nom:GraefUI:23 N: 91 D: Object variable or With block variable not set
+30/01/2005 22:21:00 HandleData. CadOri:/GIRAR~85220 Nom:WoferUI:19 N: 6 D: Overflow
+30/01/2005 23:33:57 NPCAI Serpiente 0 0 mapa:146 x:70 y:54 Mov:3 TargU:3 TargN:0
+30/01/2005 23:33:59 NPCAI Serpiente 0 0 mapa:146 x:62 y:55 Mov:3 TargU:3 TargN:0
+30/01/2005 23:34:02 NPCAI Gallo salvaje 0 0 mapa:146 x:54 y:55 Mov:3 TargU:3 TargN:0
+31/01/2005 0:11:37 NPCAI Serpiente 0 0 mapa:29 x:80 y:89 Mov:3 TargU:3 TargN:0
+31/01/2005 0:16:34 NPCAI Serpiente 0 0 mapa:29 x:87 y:70 Mov:3 TargU:9 TargN:0
+31/01/2005 0:18:55 NPCAI Murcielago 0 0 mapa:29 x:87 y:53 Mov:3 TargU:28 TargN:0
+31/01/2005 0:19:00 NPCAI Aguila 0 0 mapa:29 x:84 y:57 Mov:3 TargU:4 TargN:0
+31/01/2005 0:21:02 NPCAI Lobo 0 0 mapa:29 x:87 y:39 Mov:4 TargU:9 TargN:0
+31/01/2005 0:21:12 NPCAI Lobo 0 0 mapa:29 x:86 y:49 Mov:3 TargU:9 TargN:0
+31/01/2005 0:21:28 NPCAI Lobo 0 0 mapa:29 x:86 y:8 Mov:3 TargU:9 TargN:0
+31/01/2005 0:21:40 NPCAI Serpiente 0 0 mapa:29 x:82 y:19 Mov:3 TargU:7 TargN:0
+31/01/2005 0:40:12 NPCAI Escorpion 0 0 mapa:29 x:85 y:31 Mov:3 TargU:14 TargN:0
+31/01/2005 1:41:17 NPCAI Esqueleto Guerrero 0 0 mapa:129 x:74 y:79 Mov:4 TargU:6 TargN:0
+31/01/2005 1:41:53 NPCAI Murcielago 0 0 mapa:29 x:82 y:33 Mov:3 TargU:9 TargN:0
+31/01/2005 2:21:19 NPCAI Serpiente 0 0 mapa:37 x:75 y:16 Mov:3 TargU:5 TargN:0
+31/01/2005 2:23:53 NPCAI Serpiente 0 0 mapa:37 x:78 y:32 Mov:3 TargU:5 TargN:0
+31/01/2005 2:23:54 NPCAI Esqueleto 0 0 mapa:37 x:78 y:32 Mov:3 TargU:1 TargN:0
+31/01/2005 2:23:54 NPCAI Serpiente 0 0 mapa:37 x:79 y:31 Mov:3 TargU:4 TargN:0
+31/01/2005 2:24:07 NPCAI Zombie 0 0 mapa:37 x:79 y:31 Mov:4 TargU:2 TargN:0
+31/01/2005 3:26:43 HandleData. CadOri:/tom~91947 Nom:RekusUI:3 N: 9 D: Subscript out of range
+31/01/2005 4:23:05 NPCAI Demonio 0 0 mapa:78 x:49 y:10 Mov:10 TargU:5 TargN:0
+31/01/2005 14:10:22 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+31/01/2005 14:10:22 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+31/01/2005 14:10:22 Error en MuereNpc
+31/01/2005 15:03:47 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+31/01/2005 15:03:47 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+31/01/2005 15:03:47 Error en MuereNpc
+31/01/2005 16:17:56 HandleData. CadOri:/JUGAR NUMERO~74180 Nom:TARUI:2 N: 13 D: Type mismatch
+31/01/2005 17:56:54 HandleData. CadOri:AT~87200 Nom:rapsodiaUI:4 N: 9 D: Subscript out of range
+31/01/2005 18:20:46 NPCAI Tulkas Oscuro 0 0 mapa:103 x:67 y:60 Mov:3 TargU:8 TargN:0
+31/01/2005 18:22:33 NPCAI Tulkas Oscuro 0 0 mapa:103 x:44 y:73 Mov:3 TargU:0 TargN:0
+31/01/2005 18:25:47 NPCAI Tulkas Oscuro 0 0 mapa:103 x:80 y:61 Mov:3 TargU:0 TargN:0
+31/01/2005 19:21:53 HandleData. CadOri:/dt~61465 Nom:VardaUI:19 N: 9 D: Subscript out of range
+31/01/2005 19:29:49 HandleData. CadOri:AT~64309 Nom:KeldronUI:27 N: 9 D: Subscript out of range
+31/01/2005 20:20:14 NPCAI Gallo salvaje 0 0 mapa:146 x:14 y:57 Mov:3 TargU:19 TargN:0
+31/01/2005 20:41:53 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+31/01/2005 20:41:53 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+31/01/2005 20:41:53 Error en MuereNpc
+31/01/2005 23:13:00 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+31/01/2005 23:13:00 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+31/01/2005 23:13:00 Error en MuereNpc
+31/01/2005 23:13:54 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+31/01/2005 23:13:54 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+31/01/2005 23:13:54 Error en MuereNpc
+01/02/2005 3:38:39 HandleData. CadOri:/tom~83850 Nom:rapsodiaUI:3 N: 9 D: Subscript out of range
+01/02/2005 3:39:29 HandleData. CadOri:AT~7092 Nom:EorLUI:15 N: 9 D: Subscript out of range
+01/02/2005 13:39:39 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 13:39:39 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 13:39:39 Error en MuereNpc
+01/02/2005 13:40:24 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 13:40:24 Error en TIMER_AI_Timer  mapa:0
+01/02/2005 13:40:24 Error en MuereNpc
+01/02/2005 13:44:18 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 13:44:18 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 13:44:18 Error en MuereNpc
+01/02/2005 13:53:07 HandleData. CadOri:/silbar~17182 Nom:LandraxUI:7 N: 9 D: Subscript out of range
+01/02/2005 14:35:25 HandleData. CadOri:/silbar~2926 Nom:LandraxUI:14 N: 9 D: Subscript out of range
+01/02/2005 16:01:10 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 16:01:10 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 16:01:10 Error en MuereNpc
+01/02/2005 17:06:33 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 17:06:33 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 17:06:33 Error en MuereNpc
+01/02/2005 17:15:12 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 17:15:12 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 17:15:12 Error en MuereNpc
+01/02/2005 17:24:24 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 17:24:24 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 17:24:24 Error en MuereNpc
+01/02/2005 17:25:24 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 17:25:24 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 17:25:24 Error en MuereNpc
+01/02/2005 17:26:53 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 17:26:53 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 17:26:53 Error en MuereNpc
+01/02/2005 18:00:35 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 18:00:35 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 18:00:35 Error en MuereNpc
+01/02/2005 18:07:24 NPCAI Tulkas Oscuro 0 0 mapa:103 x:32 y:14 Mov:3 TargU:0 TargN:0
+01/02/2005 18:08:51 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 18:08:51 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 18:08:51 Error en MuereNpc
+01/02/2005 18:12:53 NPCAI Tulkas Oscuro 0 0 mapa:103 x:41 y:60 Mov:3 TargU:0 TargN:0
+01/02/2005 18:16:23 NPCAI Tulkas Oscuro 0 0 mapa:103 x:44 y:91 Mov:3 TargU:0 TargN:0
+01/02/2005 18:58:00 NPCAI Araña gigante 0 0 mapa:35 x:75 y:70 Mov:3 TargU:1 TargN:5208
+01/02/2005 19:05:13 NPCAI Gallo salvaje 0 0 mapa:86 x:59 y:84 Mov:3 TargU:22 TargN:0
+01/02/2005 19:06:55 NPCAI Gallo salvaje 0 0 mapa:86 x:19 y:65 Mov:3 TargU:22 TargN:0
+01/02/2005 19:07:52 NPCAI Murcielago 0 0 mapa:86 x:19 y:61 Mov:3 TargU:22 TargN:0
+01/02/2005 19:08:20 NPCAI Gallo salvaje 0 0 mapa:86 x:19 y:41 Mov:3 TargU:22 TargN:0
+01/02/2005 19:08:33 NPCAI Murcielago 0 0 mapa:86 x:35 y:43 Mov:3 TargU:22 TargN:0
+01/02/2005 19:08:43 NPCAI Serpiente 0 0 mapa:86 x:35 y:52 Mov:4 TargU:22 TargN:0
+01/02/2005 19:08:55 NPCAI Murcielago 0 0 mapa:86 x:35 y:63 Mov:3 TargU:22 TargN:0
+01/02/2005 19:09:01 NPCAI Gallo salvaje 0 0 mapa:86 x:35 y:70 Mov:4 TargU:22 TargN:0
+01/02/2005 19:13:12 NPCAI Murcielago 0 0 mapa:86 x:79 y:49 Mov:3 TargU:22 TargN:0
+01/02/2005 19:13:16 NPCAI Gallo salvaje 0 0 mapa:86 x:76 y:54 Mov:3 TargU:22 TargN:0
+01/02/2005 19:13:22 NPCAI Serpiente 0 0 mapa:86 x:77 y:49 Mov:3 TargU:22 TargN:0
+01/02/2005 19:13:23 NPCAI Gallo salvaje 0 0 mapa:86 x:77 y:49 Mov:3 TargU:22 TargN:0
+01/02/2005 19:30:14 NPCAI Rata Gigante 0 0 mapa:55 x:30 y:56 Mov:3 TargU:5 TargN:0
+01/02/2005 19:30:21 NPCAI Rata Gigante 0 0 mapa:55 x:31 y:57 Mov:3 TargU:22 TargN:0
+01/02/2005 19:40:19 NPCAI Escorpion 0 0 mapa:53 x:88 y:9 Mov:3 TargU:22 TargN:0
+01/02/2005 19:40:19 NPCAI Tortuga gigante 0 0 mapa:53 x:89 y:10 Mov:3 TargU:5 TargN:0
+01/02/2005 19:42:28 NPCAI Escorpion 0 0 mapa:53 x:85 y:10 Mov:3 TargU:22 TargN:0
+01/02/2005 19:42:49 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 19:42:49 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 19:42:49 Error en MuereNpc
+01/02/2005 19:45:33 NPCAI Lobo 0 0 mapa:53 x:91 y:59 Mov:4 TargU:22 TargN:0
+01/02/2005 19:47:20 NPCAI Escorpion 0 0 mapa:53 x:84 y:72 Mov:3 TargU:5 TargN:0
+01/02/2005 19:50:06 HandleData. CadOri:AT~41822 Nom:KraztUI:28 N: 9 D: Subscript out of range
+01/02/2005 19:50:09 NPCAI Serpiente 0 0 mapa:53 x:70 y:71 Mov:3 TargU:5 TargN:0
+01/02/2005 20:00:05 NPCAI Escorpion 0 0 mapa:53 x:33 y:76 Mov:3 TargU:22 TargN:0
+01/02/2005 20:00:41 NPCAI Serpiente 0 0 mapa:53 x:33 y:67 Mov:3 TargU:22 TargN:0
+01/02/2005 20:00:42 NPCAI Serpiente 0 0 mapa:53 x:33 y:67 Mov:3 TargU:22 TargN:0
+01/02/2005 21:12:40 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 21:12:40 Error en TIMER_AI_Timer  mapa:0
+01/02/2005 21:12:40 Error en MuereNpc
+01/02/2005 21:30:09 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 21:30:09 Error en TIMER_AI_Timer  mapa:0
+01/02/2005 21:30:09 Error en MuereNpc
+01/02/2005 21:34:04 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 21:34:04 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 21:34:04 Error en MuereNpc
+01/02/2005 21:37:53 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 21:37:53 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 21:37:53 Error en MuereNpc
+01/02/2005 21:54:01 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 21:54:01 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 21:54:01 Error en MuereNpc
+01/02/2005 22:49:49 HandleData. CadOri:CHAN0-2~92118 Nom:OfSiDeUI:15 N: 9 D: Subscript out of range
+01/02/2005 22:54:54 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 22:54:54 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 22:54:54 Error en MuereNpc
+01/02/2005 23:33:41 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 23:33:41 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 23:33:41 Error en MuereNpc
+01/02/2005 23:34:43 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+01/02/2005 23:34:43 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+01/02/2005 23:34:43 Error en MuereNpc
+02/02/2005 0:00:41 NPCAI Tulkas Oscuro 0 0 mapa:103 x:29 y:46 Mov:3 TargU:9 TargN:0
+02/02/2005 0:18:35 HandleData. CadOri:AT~92028 Nom:ManweUI:10 N: 9 D: Subscript out of range
+02/02/2005 1:56:41 HandleData. CadOri:/jugar numero~86947 Nom:aoshiUI:5 N: 13 D: Type mismatch
+02/02/2005 1:57:15 HandleData. CadOri:/JUGAR NUMERO~69331 Nom:aoshiUI:9 N: 13 D: Type mismatch
+02/02/2005 2:59:26 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+02/02/2005 2:59:26 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+02/02/2005 2:59:26 Error en MuereNpc
+02/02/2005 3:03:29 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+02/02/2005 3:03:29 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+02/02/2005 3:03:29 Error en MuereNpc
+02/02/2005 13:00:50 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+02/02/2005 13:00:50 Error en TIMER_AI_Timer  mapa:0
+02/02/2005 13:00:50 Error en MuereNpc
+02/02/2005 13:08:58 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+02/02/2005 13:08:58 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+02/02/2005 13:08:58 Error en MuereNpc
+02/02/2005 18:22:41 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+02/02/2005 18:22:41 Error en TIMER_AI_Timer NPC SIN INICIAR mapa:0
+02/02/2005 18:22:41 Error en MuereNpc
+02/02/2005 18:27:02 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+02/02/2005 18:27:02 Error en TIMER_AI_Timer  mapa:0
+02/02/2005 18:27:02 Error en MuereNpc
+02/02/2005 19:04:38 HandleData. CadOri:AT~40267 Nom:xispitoUI:12 N: 9 D: Subscript out of range
+02/02/2005 19:04:50 HandleData. CadOri:AT~89871 Nom:xispitoUI:12 N: 9 D: Subscript out of range
+02/02/2005 20:32:37 Error en tiraroro
+02/02/2005 22:29:09 HandleData. CadOri:AT~98337 Nom:lestatUI:14 N: 9 D: Subscript out of range
+03/02/2005 3:13:52 HandleData. CadOri:/silbar~94180 Nom:RekusUI:4 N: 9 D: Subscript out of range
+03/02/2005 3:16:08 HandleData. CadOri:/silbar~2704 Nom:RekusUI:4 N: 9 D: Subscript out of range
+03/02/2005 4:47:42 NPCAI NPC SIN INICIAR 0 0 mapa:0 x:0 y:0 Mov:0 TargU:0 TargN:0
+03/02/2005 4:47:42 Error en TIMER_AI_Timer NP

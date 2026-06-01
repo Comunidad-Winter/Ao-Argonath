@@ -1,0 +1,10 @@
+[MAPA118]
+Name=Mirkwood
+MusicNum=94
+Terreno=NIEVE
+Zona=CIUDAD
+Restringir=No
+BackUp= 1
+Pk=1
+StartPos=0-0-0
+Criminal= 0

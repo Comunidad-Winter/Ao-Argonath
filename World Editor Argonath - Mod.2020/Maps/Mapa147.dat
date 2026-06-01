@@ -1,0 +1,14 @@
+[Mapa147]
+Name=Osgiliath
+MusicNum=93
+StartPos=0-0-0
+Terreno=CIUDAD
+Zona=CIUDAD
+Restringir=No
+BackUp= 1
+pk=1
+Criminal= 0
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0

@@ -1,0 +1,703 @@
+'En este archivo se configura si se debe mostrar las lluvias en los distintos mapas.
+'1 se muestra
+'2 no se muestra.
+'La versión binaria de este archivo es la que usa el cliente.
+
+
+'IMPORTANTE: asegúrese que el campo NumMaps de este archivo es igual al de inicio.con!
+
+[INIT]
+NumMaps=230
+
+[Map1] 'Bosque
+LLuvia=1
+
+[Map2] 'Bosque
+LLuvia=1
+
+[Map3] 'Bosque
+LLuvia=1
+
+[Map4] 'Bosque
+LLuvia=1
+
+[Map5] 'Bosque
+LLuvia=1
+
+[Map6] 'Bosque
+LLuvia=1
+
+[Map7] 'Bosque
+LLuvia=1
+
+[Map8] 'Bosque
+LLuvia=1
+
+[Map9] 'Bosque
+LLuvia=1
+
+[Map10] 'Bosque
+LLuvia=1
+
+[Map11] 'Bosque
+LLuvia=1
+
+[Map12] 'Bosque
+LLuvia=1
+
+[Map13] 'Bosque
+LLuvia=1
+
+[Map14] 'Bosque
+LLuvia=1
+
+[Map15] 'Bosque
+LLuvia=1
+
+[Map16] 'Bosque
+LLuvia=1
+
+[Map17] 'Bosque
+LLuvia=1
+
+[Map18] 'Bosque
+LLuvia=1
+
+[Map19] 'Bosque
+LLuvia=1
+
+[Map20] 'Bosque
+LLuvia=1
+
+[Map21] 'Bosque
+LLuvia=1
+
+[Map22] 'Bosque
+LLuvia=1
+
+[Map23] 'Bosque
+LLuvia=1
+
+[Map24] 'Bosque
+LLuvia=1
+
+[Map25] 'Bosque
+LLuvia=1
+
+[Map26] 'Bosque
+LLuvia=1
+
+[Map27] 'Bosque
+LLuvia=1
+
+[Map28] 'Bosque
+LLuvia=1
+
+[Map29] 'Bosque
+LLuvia=1
+
+[Map30] 'Bosque
+LLuvia=1
+
+[Map31] 'Bosque
+LLuvia=1
+
+[Map32] 'Bosque
+LLuvia=1
+
+[Map33] 'Bosque
+LLuvia=1
+
+[Map34] 'Bosque
+LLuvia=1
+
+[Map35] 'Bosque
+LLuvia=1
+
+[Map36] 'Bosque
+LLuvia=1
+
+[Map37] 'Bosque
+LLuvia=1
+
+[Map38] 'Bosque
+LLuvia=1
+
+[Map39] 'Bosque
+LLuvia=1
+
+[Map40] 'Bosque
+LLuvia=1
+
+[Map41] 'Bosque
+LLuvia=1
+
+[Map42] 'Bosque
+LLuvia=1
+
+[Map43] 'Bosque
+LLuvia=1
+
+[Map44] 'Bosque
+LLuvia=1
+
+[Map45] 'Bosque
+LLuvia=1
+
+[Map46] 'Bosque
+LLuvia=1
+
+[Map47] 'Bosque
+LLuvia=1
+
+[Map48] 'Bosque
+LLuvia=0
+
+[Map49] 'Bosque
+LLuvia=1
+
+[Map50] 'Bosque
+LLuvia=1
+
+[Map51] 'Bosque
+LLuvia=1
+
+[Map52] 'Bosque
+LLuvia=1
+
+[Map53] 'Bosque
+LLuvia=1
+
+[Map54] 'Bosque
+LLuvia=1
+
+[Map55] 'Bosque
+LLuvia=1
+
+[Map56] 'Bosque
+LLuvia=1
+
+[Map57] 'Bosque
+LLuvia=1
+
+[Map58] 'Bosque
+LLuvia=1
+
+[Map59] 'Bosque
+LLuvia=1
+
+[Map60] 'Bosque
+LLuvia=1
+
+[Map61] 'Bosque
+LLuvia=1
+
+[Map62] 'Bosque
+LLuvia=1
+
+[Map63] 'Bosque
+LLuvia=1
+
+[Map64] 'Bosque
+LLuvia=1
+
+[Map65] 'Bosque
+LLuvia=1
+
+[Map66] 'Bosque
+LLuvia=1
+
+[Map67] 'Bosque
+LLuvia=1
+
+[Map68] 'Bosque
+LLuvia=1
+
+[Map69] 'Bosque
+LLuvia=1
+
+[Map70] 'Bosque
+LLuvia=1
+
+[Map71] 'Bosque
+LLuvia=1
+
+[Map72] 'Bosque
+LLuvia=1
+
+[Map73] 'Bosque
+LLuvia=1
+
+[Map74] 'Bosque
+LLuvia=1
+
+[Map75] 'Bosque
+LLuvia=1
+
+[Map76] 'Bosque
+LLuvia=1
+
+[Map77] 'Bosque
+LLuvia=1
+
+[Map78] 'Bosque
+LLuvia=1
+
+[Map79] 'Bosque
+LLuvia=1
+
+[Map80] 'Bosque
+LLuvia=1
+
+[Map81] 'Bosque
+LLuvia=1
+
+[Map82] 'Bosque
+LLuvia=1
+
+[Map83] 'Bosque
+LLuvia=1
+
+[Map84] 'Bosque
+LLuvia=1
+
+[Map85] 'Bosque
+LLuvia=1
+
+[Map86] 'Bosque
+LLuvia=0
+
+[Map87] 'Bosque
+LLuvia=0
+
+[Map88] 'Bosque
+LLuvia=0
+
+[Map89] 'Bosque
+LLuvia=0
+
+[Map90] 'Bosque
+LLuvia=0
+
+[Map91] 'Bosque
+LLuvia=0
+
+[Map92] 'Bosque
+LLuvia=0
+
+[Map93] 'Bosque
+LLuvia=0
+
+[Map94] 'Bosque
+LLuvia=0
+
+[Map95] 'Bosque
+LLuvia=0
+
+[Map96] 'Bosque
+LLuvia=0
+
+[Map97] 'Bosque
+LLuvia=0
+
+[Map98] 'Bosque
+LLuvia=0
+
+[Map99] 'Bosque
+LLuvia=0
+
+[Map100] 'Bosque
+LLuvia=0
+
+[Map101] 'Bosque
+LLuvia=0
+
+[Map102] 'Bosque
+LLuvia=0
+
+[Map103] 'Bosque
+LLuvia=0
+
+[Map104] 'Bosque
+LLuvia=0
+
+[Map105] 'Bosque
+LLuvia=0
+
+[Map106] 'Bosque
+LLuvia=0
+
+[Map107] 'Bosque
+LLuvia=1
+
+[Map108] 'Bosque
+LLuvia=1
+
+[Map109] 'Bosque
+LLuvia=1
+
+[Map110] 'Bosque
+LLuvia=1
+
+[Map111] 'Bosque
+LLuvia=1
+
+[Map112] 'Bosque
+LLuvia=1
+
+[Map113] 'Bosque
+LLuvia=1
+
+[Map114] 'Bosque
+LLuvia=1
+
+[Map115] 'Bosque
+LLuvia=1
+
+[Map116] 'Bosque
+LLuvia=1
+
+[Map117] 'Bosque
+LLuvia=1
+
+[Map118] 'Bosque
+LLuvia=1
+
+[Map119] 'Bosque
+LLuvia=1
+
+[Map120] 'Bosque
+LLuvia=1
+
+[Map121] 'Bosque
+LLuvia=1
+
+[Map122] 'Bosque
+LLuvia=1
+
+[Map123] 'Bosque
+LLuvia=1
+
+[Map124] 'Bosque
+LLuvia=1
+
+[Map125] 'Bosque
+LLuvia=1
+
+[Map126] 'Bosque
+LLuvia=0
+
+[Map127] 'Bosque
+LLuvia=1
+
+[Map128] 'Bosque
+LLuvia=1
+
+[Map129] 'Bosque
+LLuvia=1
+
+[Map130] 'Bosque
+LLuvia=1
+
+[Map131] 'Bosque
+LLuvia=1
+
+[Map132] 'Bosque
+LLuvia=1
+
+[Map133] 'Bosque
+LLuvia=1
+
+[Map134] 'Bosque
+LLuvia=1
+
+[Map135] 'Bosque
+LLuvia=1
+
+[Map136] 'Bosque
+LLuvia=1
+
+[Map137] 'Bosque
+LLuvia=1
+
+[Map138] 'Bosque
+LLuvia=1
+
+[Map139] 'Bosque
+LLuvia=1
+
+[Map140] 'Bosque
+LLuvia=1
+
+[Map141] 'Bosque
+LLuvia=1
+
+[Map142] 'Bosque
+LLuvia=1
+
+[Map143] 'Bosque
+LLuvia=1
+
+[Map144] 'Bosque
+LLuvia=1
+
+[Map145] 'Bosque
+LLuvia=1
+
+[Map146] 'Bosque
+LLuvia=1
+
+[Map147] 'Bosque
+LLuvia=1
+
+[Map148] 'Bosque
+LLuvia=1
+
+[Map149] 'Bosque
+LLuvia=1
+
+[Map150] 'Bosque
+LLuvia=1
+
+[Map151] 'Bosque
+LLuvia=1
+
+[Map152] 'Bosque
+LLuvia=1
+
+[Map153] 'Bosque
+LLuvia=1
+
+[Map154] 'Bosque
+LLuvia=1
+
+[Map155] 'Bosque
+Lluvia=1
+
+[Map156] 'Bosque
+Lluvia=1
+
+[Map157] 'Bosque
+Lluvia=1
+
+[Map158] 'Bosque
+Lluvia=1
+
+[Map159] 'Bosque
+Lluvia=1
+
+[Map160] 'Bosque
+Lluvia=1
+
+[Map161] 'Bosque
+Lluvia=1
+
+[Map162] 'Bosque
+Lluvia=1
+
+[Map163] 'Bosque
+Lluvia=1
+
+[Map164] 'Bosque
+Lluvia=1
+
+[Map165] 'Bosque
+Lluvia=1
+
+[Map166] 'Bosque
+Lluvia=1
+
+[Map167] 'Bosque
+Lluvia=1
+
+[Map168] 'Bosque
+Lluvia=1
+
+[Map169] 'Bosque
+Lluvia=1
+
+[Map170] 'Bosque
+Lluvia=1
+
+[Map171] 'Bosque
+Lluvia=1
+
+[Map172] 'Bosque
+Lluvia=1
+
+[Map173] 'Bosque
+Lluvia=1
+
+[Map174] 'Bosque
+Lluvia=1
+
+[Map175] 'Bosque
+Lluvia=1
+
+[Map176] 'Bosque
+Lluvia=1
+
+[Map177] 'Bosque
+Lluvia=1
+
+[Map178] 'Bosque
+Lluvia=1
+
+[Map179] 'Bosque
+Lluvia=1
+
+[Map180] 'Bosque
+Lluvia=1
+
+[Map181] 'Bosque
+Lluvia=1
+
+[Map182] 'Bosque
+Lluvia=1
+
+[Map183] 'Bosque
+Lluvia=1
+
+[Map184] 'Bosque
+Lluvia=1
+
+[Map185] 'Bosque
+Lluvia=1
+
+[Map186] 'Bosque
+Lluvia=1
+
+[Map187] 'Bosque
+Lluvia=1
+
+[Map188] 'Bosque
+Lluvia=1
+
+[Map189] 'Bosque
+Lluvia=1
+
+[Map190] 'Bosque
+Lluvia=1
+
+[Map190] 'Bosque
+Lluvia=1
+
+[Map191] 'Bosque
+Lluvia=1
+
+[Map192] 'Bosque
+Lluvia=1
+
+[Map193] 'Bosque
+Lluvia=1
+
+[Map194] 'Bosque
+Lluvia=1
+
+[Map195] 'Bosque
+Lluvia=1
+
+[Map196] 'Bosque
+Lluvia=1
+
+[Map197] 'Bosque
+Lluvia=1
+
+[Map198] 'Bosque
+Lluvia=1
+
+[Map199] 'Bosque
+Lluvia=1
+
+[Map200] 'Bosque
+Lluvia=1
+
+[Map201] 'Bosque
+Lluvia=1
+
+[Map202] 'Bosque
+Lluvia=1
+
+[Map203] 'Bosque
+Lluvia=1
+
+[Map204] 'Bosque
+Lluvia=1
+
+[Map205] 'Bosque
+Lluvia=1
+
+[Map206] 'Bosque
+Lluvia=1
+
+[Map207] 'Bosque
+Lluvia=1
+
+[Map208] 'Bosque
+Lluvia=1
+
+[Map209] 'Bosque
+Lluvia=1
+
+[Map210] 'Bosque
+Lluvia=1
+
+[Map211] 'Bosque
+Lluvia=1
+
+[Map212] 'Bosque
+Lluvia=1
+
+[Map213] 'Bosque
+Lluvia=1
+
+[Map214] 'Bosque
+Lluvia=1
+
+[Map215] 'Bosque
+Lluvia=1
+
+[Map216] 'Bosque
+Lluvia=1
+
+[Map217] 'Bosque
+Lluvia=1
+
+[Map218] 'Bosque
+Lluvia=1
+
+[Map219] 'Bosque
+Lluvia=1
+
+[Map220] 'Bosque
+Lluvia=1
+
+[Map221] 'Bosque
+Lluvia=1
+
+[Map222] 'Bosque
+Lluvia=1
+
+[Map223] 'Bosque
+Lluvia=1
+
+[Map224] 'Bosque
+Lluvia=1
+
+[Map225] 'Bosque
+Lluvia=1
+
+[Map226] 'Bosque
+Lluvia=1
+
+[Map227] 'Bosque
+Lluvia=1
+
+[Map228] 'Bosque
+Lluvia=0
+
+[Map229] 'Bosque
+Lluvia=0
+
+[Map230] 'Bosque
+Lluvia=0

@@ -1,0 +1,128 @@
+
+			FAQS Técnicos.
+
+1.      Tengo problemas al descomprimir el juego, o me da errores en el archivo .zip, o cuando quiero instalar el juego me da errores sobre archivos .tmp o que no se encuentran, ¿qué hago?
+
+ 
+
+Primero, verificar que se tiene una versión actual del Winzip, asimismo, si hubiera problemas con otros archivos .zip, reinstalar el Winzip.
+
+Puede ocurrir también, que el .zip de Argentum haya tenido errores al hacer el download. Para revisar eso, chequearlo desde el Winzip (entrar al Winzip, seleccionar el .zip de Argentum, ir al menú Actions y seleccionar Test).
+
+Si el archivo .zip continúa con problemas, volver a bajarlo de la página web oficial de ArgOnath.
+
+2.      En la instalación o al iniciar el juego, me dice que la versión de DirectX o DirectDraw es obsoleta o que no se puede cargar.
+
+ 
+
+Comprobar que se tenga instalada la versión 8.0a de DirectX, si esto no es así, seguir leyendo. De tener instalado DirectX 8.0a, pasar al siguiente punto (para chequear DirectX y sus controladores, ejecutar el programa DXDIAG).
+
+La última versión de ArgOnath requiere tener instalado la última versión de DirectX al momento, actualmente, la 8.0a. Para bajarla, recurrir a las siguientes direcciones, www.microsoft.com/downloads o www.microsoft.com/directx.
+
+Una vez bajado, instalarlo.
+
+3.      Bajé la última versión de DirectX y la instalé, pero sigue sin andar.
+
+ 
+
+Hay que recordar que varios programas desactivan los controladores de DirectX durante su ejecución. Generalmente, los programas que desactivan totalmente DirectX son los destinados a videoconferencias, el Netmeeting por ejemplo, desactiva absolutamente todos los controladores DirectX.
+
+Al iniciar o instalar ArgOnath, verificar que no haya corriendo otros programas que no sean los necesarios para el funcionamiento de Windows.
+
+Si ya verificaron que no hay otros programas corriendo, puede que la instalación de DirectX haya sido defectuosa, hacerlo nuevamente.
+
+4.  Cuando entro a la página de creación de personajes, veo todo distorsionado, las imágenes no se corresponden, o los botones están fuera de lugar y no pasa nada cuando cliqueo en ellos.
+
+ 
+
+Verificar que la configuración del monitor esté establecida en una resolución de 800x600 (Inicio, Configuración, Pantalla, solapa Configuración). 
+
+Si se trata de los botones fuera de lugar, o bien que al cliquearlos no funcionan, verificar que el tamaño de las fuentes esté establecido en “pequeñas” (Inicio, Configuración, Pantalla, solapa Configuración).
+
+5.  Constantemente, al intentar conectarme, me dice que la conexión ha sido reseteada por el servidor remoto, o bien que no se puede alcanzar el servidor.
+
+ 
+
+Recordar que el servidor donde corre ArgOnath puede congestionarse y no permitir el acceso de más usuarios. Además, en ese instante puede estar actualizándose o trabajando sobre el servidor. Si fueran estos casos, más tarde o al día siguiente, no habría problemas en conectarse.
+
+Si están tratando de iniciar el juego en máquinas en red o a través de un servidor proxy, recordar que el Administrador de la red o el servidor debe autorizar el número IP y de Puerto del servidor de Argentum para que se pueden conectar el resto de las máquinas.
+
+Además, verificar que no exista ningún firewall o programa similar que pudiera estar bloqueando el acceso al servidor de Argentum.
+
+6.  El juego me va muy lento, ¿cómo puedo aumentar su velocidad?
+
+ 
+
+Como es imposible dar una solución única a este problema, debido a las diferencias en hardware y software que puedan tener los diferentes usuarios, se dan pautas generales.
+
+ 
+
+En parte, puede ser por el lag, si bien se está continuamente trabajando en mejorar el programa cliente para que sufra la menor cantidad de lag posible, se recomienda no tener corriendo muchos programas que utilicen Internet mientras se juega ArgOnath.
+
+Del mismo modo, evitar que la máquina utilice muchos recursos mientras se inicia el juego. Generalmente, se recomienda que el PC donde se inicia el juego tenga al menos un 80% de recursos libres al ejecutar Argentum (verificar la memoria libre con el programa msinfo32.exe).
+
+Comprobar que no haya programas residentes innecesarios (con la combinación de teclas ctrl+alt+del se abre una pequeña ventana mostrando los programas que están corriendo, dejar Explorer, Systray, el antivirus y el firewall para achicar recursos utilizados).
+
+Otras recomendaciones importantes son: mantener los drivers de la tarjeta de video actualizados (para ello, recurrir a la página web oficial del fabricante), realizar una defragmentación regular del disco duro, verificar que la configuración del módem permita que se conecte a cualquier velocidad (Inicio, Configuración, Módems, General, Propiedades).
+
+Una utilidad de configuración viene incluida con el juego (AOSetup), desde allí se tiene la opción para desactivar totalmente la música y el sonido del juego, lo que provoca la liberación de recursos del sistema. Asimismo, se puede anular el renderizado de las costas con el mismo objeto.
+
+7.  Nota respecto a otros programas o aplicaciones NO OFICIALES que algunos jugadores utilizan o sugieren utilizar.
+
+ 
+
+Es sabido del uso de ciertos programas NO PERMITIDOS, tales como programitas para ejecutar “macros” o “bots”, o bien del tipo “speed hack”. El uso de esos programas no está permitido, no sólo por el hecho de que es una forma de obtener una ventaja injusta sobre el resto de los jugadores, sino que también son fuente de problemas en el servidor. Ciertos programas de macros han llegado a congestionar el servidor debido al inmenso paquete de comandos que enviaban, y el “speed hack” ha provocado otros problemas.
+
+
+
+		FAQs Preguntas más comunes
+
+1.  Algunos objetos, no tienen valor aparente, como la madera, ¿qué hago con ella?
+
+
+Te recomuendamos q guardes esos objetos que parece q no tienen calor, los Gms haremos quests e iremos incluyendo novedades y probablemente esos objetos te puedan ser de gran valor mas adelante.
+
+
+2.  ¿Por qué estais continuamente cambiando la experiencia y otras cosas del servidor?
+
+Intentamos mejorar el server de Argonath, adaaptando lo que creemos según vamos avanzando, tenemos en cuenta vuestras opiniones y las valoramos. Cualquier sugerencia os pedimos la postéeis en el for de la web. 
+
+
+3.   Llevaba más de 100k encima y se me han caido, ¿es un bug?
+
+No es un bug, en ArgOnath hemos creido que es mejor que se pueda caer el dinero sea cual sea la cantidad, así creemos que le damos un toque de realismo al juego. 
+
+
+4. No hay clases trabajadoras (leñador, minero, etc.) ¿Cómo consigo un barco, flechas etc.?
+
+En ArgOnath hemos eliminado las clases trabajadoras por diversos motivos. Una es porque así evitamos las macros sean asistidas o no, lo que disminuye considerablemente el lag. Otra es que hemos puesto a la venta casi todos los objetos, aparte de darlos en quests y torneos. Por lo tanto esta prohibido cualquier clase de macro, sea asistido o no.
+
+
+5.  El mapa no es el mismo que otros servidores ni siquiera se parece.
+
+Hemos intentado recrear el juego en la Tierra Media y en el mundo de El Señor De Los Anillos intentando ser fieles a esaa filosofia hemos cambiado el nombre a algunos hechizos, hemos puesto NPC de ESDLA tipo Gandalf, Bilbo Bolsón y otros NPC hóstiles como Ents, Balrog, Trolls, Saruman, Grima, Gollum, Ellalaaraña, etc... 
+
+
+6.   El mundo de ArgOnath está separado por un río, ¿no hay puentes para cruzarlo?
+
+No, no los hay, como sucede en la Tierra Media el río Ánduin separa en dos el continente solo pudiendo ser atravesado por el desierto o en barca dándole así otro toque de relaismo. 
+
+7.   En este servidor los pjs tienen mucha vida, ¿a qué se debe?
+
+Está a propósito, hemos incluido una variable de raza además de la de clase de otros servidores, sí la vida sube más y en niveles altos será más difícil que os maten de un solo golpe.
+
+
+8.  ¿Dónde está el sacerdote?
+
+Hemos eliminado al NPc sacerdote por una curandera que ahce las mismas funciones.
+
+9.   En algunas ciudades no estan todos los comerciantes, es un error?
+
+No es un error, hemos incluido unos comerciantes en algunas ciudades y otros en otras, asi tenéis que explorar un poco el mundo de ArgOnath.
+
+10.   He leído el FAQ, pero tengo otras dudas, ¿dónde me pueden ayudar?
+
+Tenemos el foro para cualquier duda http://miarroba.com/foros/ver.php?id=385615 si tuvieses algún problema o alguna idea q compartir con nosotros, puedes postear en errores o sugerencias y alli serás informado.
+
+
+

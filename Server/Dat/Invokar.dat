@@ -1,0 +1,326 @@
+'#################### LISTA DE SPAWN #############################
+[INIT]
+NumNPCs=107
+
+
+[LIST]
+NI1=500
+NN1=Murcielago
+
+NI2=501
+NN2=Lobo
+
+NI3=502
+NN3=Zombie
+
+NI4=503
+NN4=Esqueleto
+
+NI5=504
+NN5=Serpiente cobra
+
+NI6=505
+NN6=Goblin
+
+NI7=506
+NN7=Gallo Salvaje
+
+NI8=507
+NN8= Lord Zombie
+
+NI9=508
+NN9=Esqueleto Guerrero
+
+NI10=509
+NN10=Dragon rojo
+
+NI11=510
+NN11=Araña gigante
+
+NI12=523
+NN12=Orco
+
+NI13=529
+NN13=Escorpion
+
+NI14=530
+NN14=Bandido
+
+NI15=531
+NN15=Asesino
+
+NI16=541
+NN16=Ogro
+
+NI17=540
+NN17=Duende
+
+NI18=537
+NN18=Beholder
+
+NI19=538
+NN19=Oso Pardo
+
+NI20=534
+NN20=Hormiga Gigante
+
+NI21=524
+NN21=Jefe Trasgo
+
+NI22=525
+NN22=Águila
+
+NI23=533
+NN23=Cuervo
+
+NI24=535
+NN24=Hormiga
+
+NI25=536
+NN25=Rata
+
+NI26=539
+NN26=Tortuga Gigante
+
+NI27=543
+NN27=Demonio
+
+NI28=542
+NN28=Gran Dragón Rojo
+
+NI29=548
+NN29=Leviatán
+
+NI30=549
+NN30=Trasgo Brujo
+
+NI31=550
+NN31=Bruja
+
+NI32=551
+NN32=Mago Malvado
+
+NI33=552
+NN33=Golem
+
+NI34=553
+NN34=Medusa
+
+NI35=554
+NN35=Liche
+
+NI36=555
+NN36=Lord Trasgo
+
+NI37=556
+NN37=Quark
+
+NI38=557
+NN38=Jabalí salvaje
+
+NI39=558
+NN39=Manwe oscuro
+
+NI40=559
+NN40=Varda oscura
+
+NI41=560
+NN41=Mandos oscuro
+
+NI42=561
+NN42=Melian oscura
+
+NI43=562
+NN43=Tilion oscuro
+
+NI44=567
+NN44=Nazgul
+
+NI45=568
+NN45=Saruman
+
+NI46=569
+NN46=Gran Dragón Azul
+
+NI47=570
+NN47=Gran Dragón Verde
+
+NI48=571
+NN48=Gran Dragón Gris
+
+NI49=572
+NN49=Ent
+
+NI50=573
+NN50=Gollum
+
+NI51=574
+NN51=Jinete Oscuro
+
+NI52=575
+NN52=Grima
+
+NI53=576
+NN53=Troll
+
+NI54=577
+NN54=Ella-Laraña
+
+NI55=578
+NN55=Rey Brujo
+
+NI56=579
+NN56=Balrog
+
+NI57=580
+NN57=No Muerto
+
+NI58=581
+NN58=Smaug
+
+NI59=582
+NN59=Enano Mezquino
+
+NI60=583
+NN60=Sauron
+
+NI61=584
+NN61=Araña
+
+NI62=585
+NN62=Olifante
+
+NI63=586
+NN63=No Muerto invisible
+
+NI64=587
+NN64=Lorien oscuro
+
+NI65=588
+NN65=Tulkas oscuro
+
+NI66=589
+NN66=Orome oscuro
+
+NI67=590
+NN67=Osse oscuro
+
+NI68=591
+NN68=Huargo salvaje
+
+NI69=592
+NN69=Oso polar
+
+NI70=593
+NN70=Golem de hielo
+
+NI71=594
+NN71=Lobo polar
+
+NI72=595
+NN72=Piraña
+
+NI73=596
+NN73=Barco fantasma
+
+NI74=597
+NN74=Barco pirata
+
+NI75=598
+NN75=Barco de guerra pirata
+
+NI76=599
+NN76=Sirena
+
+NI77=600
+NN77=Tumulario
+
+NI78=601
+NN78=Demonio infernal
+
+NI79=602
+NN79=Olog Hai
+
+NI80=603
+NN80=Lobo maldito
+
+NI81=604
+NN81=Araña de pantano
+
+NI82=605
+NN82=Ogro de guerra
+
+NI83=615
+NN83=Melkor
+
+NI84=616
+NN84=Rey Manwe Oscuro
+
+NI85=617
+NN85=Piñata Maléfica
+
+NI86=618
+NN86=Olifante Guerrero
+
+NI87=619
+NN87=Istar Enajenado
+
+NI88=620
+NN88=Bárbol
+
+NI89=621
+NN89=Gothmog
+
+NI90=622
+NN90=Lobo Helado
+
+NI91=623
+NN91=Oso Helado
+
+NI92=624
+NN92=Golem Helado
+
+NI93=625
+NN93=Medusa Guerrera
+
+NI94=626
+NN94=Demonio del Averno
+
+NI95=627
+NN95=Olifante Acorazado
+
+NI96=628
+NN96=Golem Acorazado
+
+NI97=629
+NN97=Ogro Líder
+
+NI98=630
+NN98=Troll del Abismo
+
+NI99=631
+NN99=Mago Oscuro
+
+NI100=632
+NN100=Bruja Oscura
+
+NI101=633
+NN101=Nigromante
+
+NI102=634
+NN102=Gran jefe Trasgo
+
+NI103=635
+NN103=Fuego Fatuo
+
+NI104=636
+NN104=Elemental de Agua
+
+NI105=637
+NN105=Elemental de Fuego
+
+NI106=638
+NN106=Elemental de Tierra
+
+NI107=639
+NN107=Khamul

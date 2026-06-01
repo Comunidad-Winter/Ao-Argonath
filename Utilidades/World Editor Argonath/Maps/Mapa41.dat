@@ -1,0 +1,8 @@
+[Mapa41]
+Name=Abismo de Helm
+MusicNum=99
+StartPos=0-0-0
+Terreno=CIUDAD
+Zona=CAMPO
+Restringir=No
+Criminal=2

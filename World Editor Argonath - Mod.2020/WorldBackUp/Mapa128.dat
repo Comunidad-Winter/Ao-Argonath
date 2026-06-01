@@ -1,0 +1,10 @@
+[Mapa128]
+Name=Ciudad del Lago
+MusicNum=29
+StartPos=0-0-0
+Terreno=NIEVE
+Zona=CIUDAD
+Restringir=No
+BackUp= 1
+pk=1
+Criminal= 0

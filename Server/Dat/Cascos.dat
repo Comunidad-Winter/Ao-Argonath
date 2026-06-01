@@ -1,0 +1,134 @@
+[INIT]
+NumCascos=23
+
+[CASCO1]
+Head1=4315
+Head2=4312
+Head3=4311
+Head4=4314
+
+[CASCO3]
+Head1=4319
+Head2=4317
+Head3=4316
+Head4=4318
+
+[CASCO4]
+Head1=5387
+Head2=5385
+Head3=5384
+Head4=5386
+
+[CASCO5]
+Head1=5391
+Head2=5389
+Head3=5388
+Head4=5390
+
+[CASCO6]
+Head1=5395
+Head2=5393
+Head3=5392
+Head4=5394
+
+[CASCO7]
+Head1=5399
+Head2=5397
+Head3=5396
+Head4=5398
+
+[CASCO8]
+Head1=5403
+Head2=5401
+Head3=5400
+Head4=5402
+
+[CASCO9]
+Head1=5407
+Head2=5405
+Head3=5404
+Head4=5406
+
+[CASCO10]
+Head1=5411
+Head2=5409
+Head3=5408
+Head4=5410
+
+[CASCO11]
+Head1=5415
+Head2=5413
+Head3=5412
+Head4=5414
+
+[CASCO12] 'Corona de flores
+Head1=14045
+Head2=14043
+Head3=14042
+Head4=14044
+
+[CASCO13] 'Sombrero de mago morado
+Head1=14158
+Head2=14156
+Head3=14155
+Head4=14157
+
+[CASCO14] 'Sombrero de mago rojo
+Head1=14162
+Head2=14160
+Head3=14159
+Head4=14161
+
+[CASCO15] 'Sombrero de mago azul
+Head1=14166
+Head2=14164
+Head3=14163
+Head4=14165
+
+[CASCO16] 'Corona calavera
+Head1=14538
+Head2=14536
+Head3=14535
+Head4=14537
+
+[CASCO17] 'Yelmo élfico
+Head1=14542
+Head2=14540
+Head3=14539
+Head4=14541
+
+[CASCO18] 'Casco de pico
+Head1=14730
+Head2=14728
+Head3=14727
+Head4=14729
+
+[CASCO19] 'Casco con cuernos
+Head1=14910
+Head2=14908
+Head3=14907
+Head4=14909
+
+[CASCO20] 'Sombrero de mago gris
+Head1=15780
+Head2=15778
+Head3=15777
+Head4=15779
+
+[CASCO21] 'Casco Guardián del Manantial
+Head1=17479
+Head2=17477
+Head3=17476
+Head4=17478
+
+[CASCO22] 'Casco de Gondor
+Head1=17883
+Head2=17881
+Head3=17880
+Head4=17882
+
+[CASCO23] 'Casco de Sauron
+Head1=17887
+Head2=17885
+Head3=17884
+Head4=17886

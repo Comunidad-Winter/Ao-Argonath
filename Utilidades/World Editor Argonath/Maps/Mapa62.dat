@@ -1,0 +1,14 @@
+[Mapa62]
+Name=Rivendell central
+MusicNum=24
+StartPos=0-0-0
+Terreno=BOSQUE
+Zona=CIUDAD
+Restringir=No
+BackUp= 1
+pk=1
+Criminal= 2
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0

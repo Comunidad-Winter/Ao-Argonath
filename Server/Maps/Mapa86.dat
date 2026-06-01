@@ -1,0 +1,12 @@
+[Mapa86]
+MusicNum=2
+StartPos=0-0-0
+Terreno=BOSQUE
+Zona=DUNGEON
+Restringir=Si
+pk=1
+MagiaSinefecto=0
+InviSinEfecto=0
+ResuSinEfecto=0
+NoEncriptarMP=0
+BackUp= 0

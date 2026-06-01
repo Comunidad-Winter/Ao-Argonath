@@ -1,0 +1,7 @@
+[Mapa80]
+Name=Minas Tirith 2
+MusicNum=20
+StartPos=0-0-0
+Terreno=CIUDAD
+Zona=CAMPO
+Restringir=No
