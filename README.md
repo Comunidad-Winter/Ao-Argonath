@@ -1,4 +1,4 @@
-# Argonath — Servidor privado de Argentum Online ambientado en la Tierra Media
+# Argonath — Mod de Argentum Online ambientado en la Tierra Media
 
 > **Proyecto de preservación histórica.**  
 > Ao-Argonath es un fork de Argentum Online I (VB6, ~2002-2003) modificado para ambientar el mundo del juego en la Tierra Media de J.R.R. Tolkien. Incluye código fuente completo del cliente, servidor, world editor y utilidades auxiliares.
@@ -121,6 +121,21 @@ Ao-Argonath/
 El cliente conecta al servidor vía TCP. Toda la lógica de juego reside en el servidor. El cliente únicamente renderiza el estado recibido, captura input del usuario y lo envía al servidor mediante un protocolo binario propio.
 
 El servidor carga al inicio todos los datos desde archivos `.dat` (objetos, NPCs, hechizos, mapas) y mantiene el estado del mundo en memoria. El guardado del mundo (`worldsave`) se realiza periódicamente o bajo comando GM `/DOBACKUP`.
+
+---
+
+## Imagenes
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/cb15ae03-1c8d-457e-a321-61af84ccab95" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/c336f82b-3d08-4570-bb92-207c7d84f127" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f56b8e4e-69d7-490f-8c98-73d75b2fb674" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/3f9c1e6e-5482-48be-a86b-984eaba332b3" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/206085ee-425d-4524-8517-bb3d184c0fb6" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/59695b58-3039-4cf9-a9de-50f09d128220" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/a96b500b-9243-4127-bd15-12e82d8dba09" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/6af66f53-37ea-4e20-9e77-ff42716f527a" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/68548c01-2424-4dd8-8a69-69566d712a6e" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/ab3dfdb0-e8ed-41d3-a4f8-f82a7f74bcc0" />
 
 ---
 
